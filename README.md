@@ -21,9 +21,10 @@
 
 ```text
 TaCoMoE-Ext/
-├── data/
-│   └── en/
-│       └── task/               # tools/build_data.py 生成的多任务指令数据（train/valid/test）
+├── data/                       # 多任务指令数据（完整目录请从下方 Google Drive 下载）
+│   ├── en/                     # 英文多任务指令数据
+│   ├── zh/                     # 中文多任务指令数据
+│   └── task_dataset.json       # 8 个多任务的 ID 映射表
 ├── experiments/                # 实验启动脚本（如 run_tacomoe.bash）与 DeepSpeed 配置
 ├── imgs/                       # 论文模型架构图等可视化资源
 ├── resourses/                  # 外部依赖资源与配置文件
@@ -52,15 +53,44 @@ TaCoMoE-Ext/
 pip install -r requirements.txt
 ```
 
-### 2. 数据集与底座模型
-* **原始数据集**：从 [DiaASQ 官方仓库](https://github.com/unikcc/DiaASQ) 下载数据集，并放在与本项目同级的 `../DiaASQ` 目录（或通过 `--src` / `--diaasq_root` 指定路径）。
+### 2. 数据集获取（Google Drive）
+由于 `data/` 目录中部分构造好的训练数据文件体积超过 GitHub 单文件上传限制，已将完整 `data` 文件夹托管至 Google Drive（包含 `en/`、`zh/` 及 `task_dataset.json`）。你可以选择**直接下载现成数据**，或参考步骤 1 自行运行 `tools/build_data.py` 重新生成。
+
+* **Google Drive 完整 `data` 文件夹下载链接：** [点击下载完整 data 文件夹](https://drive.google.com/drive/folders/1j0mFdriLZKg_5No_EJJYjMezPsL5LnGs?usp=sharing)
+
+#### 下载与放置方式
+* **方式一：浏览器下载**
+  打开上方链接下载完整 `data` 文件夹，解压后直接放到项目根目录，覆盖/补全原有 `data/` 目录即可。
+* **方式二：Linux 服务器命令行直接拉取（推荐）**
+  ```bash
+  pip install gdown
+  gdown --folder "[https://drive.google.com/drive/folders/1j0mFdriLZKg_5No_EJJYjMezPsL5LnGs?usp=sharing](https://drive.google.com/drive/folders/1j0mFdriLZKg_5No_EJJYjMezPsL5LnGs?usp=sharing)" -O ./data
+  ```
+
+放置完成后的目录结构应如下所示：
+```text
+TaCoMoE-Ext/
+└── data/
+    ├── en/
+    │   └── task/
+    │       ├── train.json      # 英文多任务训练集
+    │       ├── valid.json      # 英文多任务验证集
+    │       ├── test.json       # 英文测试集（仅四元组任务）
+    │       └── test_all.json   # 英文测试集（含全部 8 个任务，可用于 Oracle 自检）
+    ├── zh/
+    │   └── task/               # 中文多任务数据（同上）
+    └── task_dataset.json       # 8 任务 ID 映射表
+```
+
+### 3. 原始数据集与底座模型
+* **原始数据集**：如需从头重新生成数据或运行官方评测，请从 [DiaASQ 官方仓库](https://github.com/unikcc/DiaASQ) 下载数据集，并放在与本项目同级的 `../DiaASQ` 目录（或通过 `--src` / `--diaasq_root` 指定路径）。
 * **底座模型**：支持 [Qwen2-7B-Instruct](https://huggingface.co/Qwen/Qwen2-7B-Instruct) 与 [ChatGLM3-6B](https://huggingface.co/THUDM/chatglm3-6b)。
 
 ---
 
 ## 四、完整复现与运行步骤
 
-### 步骤 1：生成多任务指令数据（`tools/build_data.py`）
+### 步骤 1：生成多任务指令数据（`tools/build_data.py`，如已下载 Google Drive 数据可跳过）
 
 将 DiaASQ 原始数据转换为 TaCoMoE 格式的 `.jsonl` 数据（将在输出目录生成 `train.json`、`valid.json`、`test.json` 及包含全部 8 个任务的 `test_all.json`）：
 
@@ -140,7 +170,7 @@ python tools/evaluate.py \
 | 复现 Epoch 1（2,923 步） | 67.51* | 61.77* | 57.08* | 40.51 | **37.36** | 78.55 |
 | 复现 Epoch 2（5,846 步，初版映射） | 87.46 | 74.49 | 59.41 | 43.06 | **40.35** | 84.57 |
 | **复现 Epoch 2（联合位置消歧 `evaluate.py`）** | **87.51** | **74.49** | **59.41** | **45.00** | **42.29** | **84.57** |
-| 原论文 TaCoMoE-Qwen2（4×4090 3 种子均值） | 91.26 | 77.81 | 64.34 | 47.96 | 45.75 | / |
+| 原论文 TaCoMoE-Qwen2（4×4090 3 种子均值） | 91.26 | 77.81 | 64.34 | 47.96 | **45.75** | / |
 
 ---
 
