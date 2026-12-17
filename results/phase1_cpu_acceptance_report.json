@@ -1,0 +1,649 @@
+{
+  "environment": {
+    "python": "3.11.2 (tags/v3.11.2:878ead1, Feb  7 2023, 16:38:35) [MSC v.1934 64 bit (AMD64)]",
+    "executable": "D:\\AppData\\Antigravity\\论文复现\\.venv_cpu\\Scripts\\python.exe",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.42.0",
+    "tokenizers": "0.19.1",
+    "tokenizer_dir": "D:\\AppData\\Antigravity\\论文复现\\local_test_assets\\qwen2-7b-tokenizer",
+    "tokenizer_files": {
+      "tokenizer.json": {
+        "size": 7028015,
+        "sha256_raw": "f7c9b2dba4a296b1aa76c16a34b8225c0c118978400d4bb66bff0902d702f5b8",
+        "sha256_lf": "f7c9b2dba4a296b1aa76c16a34b8225c0c118978400d4bb66bff0902d702f5b8"
+      },
+      "tokenizer_config.json": {
+        "size": 1288,
+        "sha256_raw": "be21acaf90e7f449b7282fdef7b06516a0102476e86cbc2108e18ac071f9cc9c",
+        "sha256_lf": "be21acaf90e7f449b7282fdef7b06516a0102476e86cbc2108e18ac071f9cc9c"
+      },
+      "vocab.json": {
+        "size": 2776833,
+        "sha256_raw": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "sha256_lf": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "merges.txt": {
+        "size": 1671839,
+        "sha256_raw": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "sha256_lf": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "config.json": {
+        "size": 663,
+        "sha256_raw": "8b9a4f6c0acf4854a2d301616d4203039c3d7972cb0a557dae98686b6c3ae4b2",
+        "sha256_lf": "8b9a4f6c0acf4854a2d301616d4203039c3d7972cb0a557dae98686b6c3ae4b2"
+      },
+      "generation_config.json": {
+        "size": 243,
+        "sha256_raw": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+        "sha256_lf": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f"
+      }
+    },
+    "chat_template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+    "vocab_size_config": 152064,
+    "vocab_size_tokenizer": 151643,
+    "pad_token_id": 151643,
+    "eos_token_id": 151645,
+    "imported_modeling_qwen2_path": "D:\\AppData\\Antigravity\\论文复现\\.venv_cpu\\Lib\\site-packages\\transformers\\models\\qwen2\\modeling_qwen2.py",
+    "imported_modeling_qwen2_hash": {
+      "size": 79701,
+      "sha256_raw": "4b4e78661d271627f9f48c94902fc33ecd979437c88db9605b4a3d0c29f18607",
+      "sha256_lf": "a10b6035a41ca8aca3e0068e846daad387995ef094f47d1685eb4cef66cdea69"
+    }
+  },
+  "param_audit_7b": {
+    "A": {
+      "trainable_params": 40685376,
+      "all_params": 7656301888,
+      "trainable_pct": 0.531397
+    },
+    "B": {
+      "trainable_params": 40804448,
+      "all_params": 7656420960,
+      "trainable_pct": 0.532944
+    },
+    "C": {
+      "trainable_params": 40804448,
+      "all_params": 7656420960,
+      "trainable_pct": 0.532944
+    }
+  },
+  "tests": {
+    "test1_passthrough_and_gradients": {
+      "status": "PASS",
+      "details": {
+        "rng_isolated_equal": true,
+        "shared_init_equal_ABC": true,
+        "dynamic_init_equal_BC": true,
+        "small_model_trainable_params": {
+          "A": 56768,
+          "B": 63200,
+          "C": 63200,
+          "added_H64": 6432
+        },
+        "mode_A_formula_max_diff": 0.0,
+        "hooked_layer_count": 14,
+        "mode_B_w2_zero_fallback_diff": 0.0,
+        "mode_C_w2_zero_fallback_diff": 0.0,
+        "forward_vs_generate_max_diff": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "bf16_router_to_expert_dtypes": [
+          "torch.float32",
+          "torch.bfloat16"
+        ],
+        "bf16_actual_aten_mul_layers": 14,
+        "gradients": {
+          "B": {
+            "step1_lora_B_grad_max": 0.0016841375036165118,
+            "step1_router_grad_max": 0.0,
+            "post_step1_lora_B_norm_sum": 1.2961680488660932,
+            "step2_P_grad_max": 8.61760725001659e-08,
+            "step2_W1_tU_cols_grad_max": 4.094804921805917e-07,
+            "step2_W1_diff_cols_grad_max": 0.0,
+            "step2_W1_flag_col_grad_max": 0.0,
+            "step2_W2_grad_max": 5.84601002628915e-05,
+            "embed_tokens_grad_is_none": true
+          },
+          "C": {
+            "step1_lora_B_grad_max": 0.0015661627985537052,
+            "step1_router_grad_max": 0.0,
+            "post_step1_lora_B_norm_sum": 1.296089178416878,
+            "step2_P_grad_max": 7.830777803974343e-08,
+            "step2_W1_tU_cols_grad_max": 3.466726070655568e-07,
+            "step2_W1_diff_cols_grad_max": 1.791811570228674e-07,
+            "step2_W1_flag_col_grad_max": 1.223942973638259e-07,
+            "step2_W2_grad_max": 5.623480319627561e-05,
+            "embed_tokens_grad_is_none": true
+          }
+        },
+        "trainer_qwen_verified_columns": [
+          "input_ids",
+          "labels",
+          "task_id",
+          "reply_meta"
+        ]
+      }
+    },
+    "test2_anti_leakage_and_sensitivity": {
+      "status": "PASS",
+      "details": {
+        "answer_change_alpha_diff": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0
+        },
+        "generate_rejects_labels_error": "ValueError: generate() must not receive reference labels (anti-leakage guard).",
+        "parent_swap_B_diff": 0.0,
+        "parent_swap_C_diff": 0.10610270500183105,
+        "c_m0_equals_b_diff": 0.0,
+        "flag_pathway_tu01_vs_tu00_diff": 0.0036191195249557495,
+        "diff_pathway_tud1_vs_tu01_diff": 0.07940671592950821,
+        "curr_swap_diffs": {
+          "A": 0.0,
+          "B": 0.07067780941724777,
+          "C": 0.06348276138305664
+        },
+        "reply_task_span_leak_error": "ValueError: Leakage guard triggered at row 0: reply task (ID 1) must have [-1,-1,-1,-1] spans, got [0,3,-1,-1]."
+      }
+    },
+    "test3_spans_and_padding": {
+      "status": "PASS",
+      "details": {
+        "invariance_diffs": {
+          "single_vs_mixed_batch": 1.1920928955078125e-07,
+          "left_pad_vs_right_pad": 0.0,
+          "batch_order_permutation": 0.0,
+          "across_map_chunks": 0.0
+        },
+        "truncation_checks": {
+          "exact_parent_boundary_diff": 0.0,
+          "partial_parent_fallback_C_vs_B_diff": 0.0,
+          "partial_current_fallback_C_vs_A_diff": 0.0
+        },
+        "negative_guard_errors": {
+          "missing_reply_meta_in_gate": "ValueError: Dynamic route_mode='C' requires input_ids, reply_meta, embed_weight, and is_reply_task.",
+          "missing_reply_meta_in_collator": "ValueError: Missing reply_meta column in EvalSeq2SeqCollator when require_reply_meta=True.",
+          "span_out_of_bounds": "ValueError: Out-of-bounds current span [244, 365) for L_prompt=364 at row 0.",
+          "misaligned_attention_mask": "ValueError: Eval attention_mask valid token count 363 != L_prompt 364 at row 0.",
+          "input_vs_context_mismatch": "ValueError: [tampered] Input line does not match last Context line: '<root>speaker1: The iPhone is excellent as the processor and iOS , and others have been beaten by Android for many years .' vs '<u1>speaker1: The iPhone is excellent as the processor and iOS , and others have been beaten by Android for many years .'."
+        }
+      }
+    },
+    "test4_generation_and_kv_cache": {
+      "status": "PASS",
+      "details": {
+        "mode_A_cache_vs_nocache_tokens_equal": true,
+        "mode_A_layer_step_calls": 140,
+        "mode_B_cache_vs_nocache_tokens_equal": true,
+        "mode_B_layer_step_calls": 140,
+        "mode_C_cache_vs_nocache_tokens_equal": true,
+        "mode_C_layer_step_calls": 140,
+        "interleaved_requests_isolated": true
+      }
+    },
+    "test5_persistence_and_integrity": {
+      "status": "PASS",
+      "details": {
+        "roundtrip": {
+          "A": {
+            "saved_key_count": 478,
+            "dynamic_keys": [],
+            "config_route_mode": "A",
+            "config_router_input_dim": 64,
+            "bitwise_equal": true
+          },
+          "B": {
+            "saved_key_count": 481,
+            "dynamic_keys": [
+              "lora_gate.fc1.weight",
+              "lora_gate.fc2.weight",
+              "lora_gate.sem_proj.weight"
+            ],
+            "config_route_mode": "B",
+            "config_router_input_dim": 64,
+            "bitwise_equal": true
+          },
+          "C": {
+            "saved_key_count": 481,
+            "dynamic_keys": [
+              "lora_gate.fc1.weight",
+              "lora_gate.fc2.weight",
+              "lora_gate.sem_proj.weight"
+            ],
+            "config_route_mode": "C",
+            "config_router_input_dim": 64,
+            "bitwise_equal": true
+          }
+        },
+        "negative_load_errors": {
+          "cli_mode_conflict": "ValueError: Explicit CLI --route_mode='B' conflicts with loaded adapter route_mode='C' (peft_path='ckpt_C').",
+          "missing_dynamic_key": "RuntimeError: Dynamic route_mode='C' checkpoint is missing router keys: ['lora_gate.fc2.weight']",
+          "unexpected_extra_key": "RuntimeError: Unexpected adapter/base-model keys in checkpoint ('default'): ['lora_gate.unexpected_extra.weight']",
+          "wrong_base_hidden_size": "ValueError: Saved router_input_dim (64) mismatches base model hidden_size (128).",
+          "wrong_tensor_shape": "RuntimeError: Shape mismatch for adapter key 'lora_gate.default.fc1.weight': checkpoint (32, 96) vs model (32, 129).",
+          "cfg_A_with_weights_C": "RuntimeError: Mode A adapter cannot accept dynamic router keys: ['lora_gate.fc1.weight', 'lora_gate.fc2.weight', 'lora_gate.sem_proj.weight']",
+          "cfg_C_with_weights_A": "RuntimeError: Dynamic route_mode='C' checkpoint is missing router keys: ['lora_gate.fc1.weight', 'lora_gate.fc2.weight', 'lora_gate.sem_proj.weight']",
+          "cfg_C_missing_router_input_dim": "ValueError: Saved Phase-1 MMOELORAS adapter_config.json (route_mode='C') is missing required field(s): ['router_input_dim']"
+        },
+        "legacy_A_compat_loaded": true
+      }
+    },
+    "test6_pre_gpu_review_adversarial_and_lifecycle": {
+      "status": "PASS",
+      "details": {
+        "adapter_adversarial": {
+          "B_cfg_with_C_weights": "RuntimeError: Adapter weights SHA-256 mismatch for 'default' (route_mode='B'): adapter_config.json expects ad19a3aec5310484d0a23ecc77ba83956ca0cab6851b661cfbf8ac927b7e29bd, but adapter_model.bin has 3b42edb7c52efaaca2198a6ad5c809ac353af652c5d5ff795d99dc4c849aab1b.",
+          "C_cfg_with_B_weights": "RuntimeError: Adapter weights SHA-256 mismatch for 'default' (route_mode='C'): adapter_config.json expects 3b42edb7c52efaaca2198a6ad5c809ac353af652c5d5ff795d99dc4c849aab1b, but adapter_model.bin has ad19a3aec5310484d0a23ecc77ba83956ca0cab6851b661cfbf8ac927b7e29bd.",
+          "in_memory_B_load_adapter_C": "ValueError: In-memory adapter config route_mode='B' conflicts with on-disk adapter_config.json route_mode='C' at 'C:\\\\Users\\\\namer\\\\AppData\\\\Local\\\\Temp\\\\tmp6wok6mbb\\\\c_ckpt'.",
+          "unknown_route_spec_version": "ValueError: Unsupported route_spec_version='unexpected_v2'; expected 'adsr_v1_20261214'.",
+          "missing_route_mode": "ValueError: Saved Phase-1 MMOELORAS adapter_config.json (route_mode='A') is missing required field(s): ['route_mode']",
+          "missing_router_proj_dim": "ValueError: Saved Phase-1 MMOELORAS adapter_config.json (route_mode='C') is missing required field(s): ['router_proj_dim']",
+          "missing_route_spec_version": "ValueError: Saved Phase-1 MMOELORAS adapter_config.json (route_mode='C') is missing required field(s): ['route_spec_version']",
+          "missing_router_input_dim": "ValueError: Saved Phase-1 MMOELORAS adapter_config.json (route_mode='C') is missing required field(s): ['router_input_dim']",
+          "missing_weights_sha256": "ValueError: Saved Phase-1 MMOELORAS adapter_config.json (route_mode='C') is missing required field(s): ['weights_sha256']",
+          "null_weights_sha256": "ValueError: Saved Phase-1 adapter_config.json (route_mode='C') has null/empty weights_sha256.",
+          "bool_router_proj_dim": "ValueError: router_proj_dim must be a positive int (not bool), got True.",
+          "contradictory_mmoeloras_causal_lm": "ValueError: Contradictory PEFT adapter_config.json at 'C:\\Users\\namer\\AppData\\Local\\Temp\\tmp6wok6mbb\\bad_mmoe_clm\\adapter_config.json': peft_type='MMOELORAS' and task_type='CAUSAL_LM' must pair MMOELORAS <-> CAUSAL_LMS.",
+          "contradictory_lora_causal_lms": "ValueError: Contradictory PEFT adapter_config.json at 'C:\\Users\\namer\\AppData\\Local\\Temp\\tmp6wok6mbb\\bad_lora_clms\\adapter_config.json': peft_type='LORA' and task_type='CAUSAL_LMS' must pair MMOELORAS <-> CAUSAL_LMS.",
+          "extra_frozen_base_key_rejected": "RuntimeError: Unexpected adapter/base-model keys in checkpoint ('default'): ['base_model.model.model.layers.0.input_layernorm.weight']",
+          "extra_base_key_left_model_unmutated": true,
+          "mismatched_tied_alias_weights": "RuntimeError: Conflicting tensor values or dtypes across tied parameter aliases 'base_model.model.model.layers.0.self_attn.q_proj.lora_A.default.loraA.0.weight' vs 'base_model.model.model.layers.0.self_attn.q_proj.lora_A.default.loraA.0.mlp.weight'."
+        },
+        "data_boundary_and_graph_adversarial": {
+          "ancestor_root_cycle": "ValueError: [cyc_root] Root self-loop violated in reply graph: first_edge=('<root>', '<u1>'), root_target=None.",
+          "ancestor_mid_cycle": "ValueError: [cyc_mid] Full reply-chain invariant violated at index 1: expected ('<u1>' -> '<root>'), got ('<u1>', '<u2>').",
+          "parent_overlaps_current_in_gate": "ValueError: Overlapping or inverted parent/current spans at row 0: parent=[244, 265), current=[244, 265).",
+          "spoofed_L_prompt_pooling_answer_forward": "ValueError: Prompt/answer boundary violation at row 0: first supervised label index 364 != L_prompt 384 (anti-leakage guard).",
+          "spoofed_L_prompt_in_collator": "ValueError: Training instance 0 has L_prompt=384 >= full sequence length 384 (no supervised target tokens).",
+          "bool_task_id_rejected": "ValueError: task_id must be an integer tensor (not bool/float), got torch.bool.",
+          "empty_prompt_train_rejected": "ValueError: [train:doc=0002:utt=1] Empty or non-string prompt in qwen2_train (silent row drop forbidden).",
+          "empty_prompt_eval_rejected": "ValueError: [eval:doc=0002:utt=1] Empty or non-string prompt in qwen2_eval (silent row drop forbidden).",
+          "full_en_train_46776_zero_drop": 46776,
+          "full_en_valid_quad_748_zero_drop": 748
+        },
+        "bf16_autocast_and_trainer_reload": {
+          "autocast_true_dynamic_linear_events": [
+            [
+              [
+                32,
+                64
+              ],
+              "torch.float32",
+              "torch.float32"
+            ],
+            [
+              [
+                32,
+                64
+              ],
+              "torch.float32",
+              "torch.float32"
+            ],
+            [
+              [
+                32,
+                129
+              ],
+              "torch.float32",
+              "torch.float32"
+            ],
+            [
+              [
+                8,
+                32
+              ],
+              "torch.float32",
+              "torch.float32"
+            ]
+          ],
+          "reloaded_gate_param_dtype": "torch.bfloat16",
+          "trainer_predict_mul_dtypes": [
+            "torch.bfloat16",
+            "torch.bfloat16"
+          ],
+          "trainer_predict_vs_bf16_ref_multiplier_delta": 0.0
+        },
+        "checkpoint_lifecycle_and_provenance": {
+          "mini_4epoch_telemetry_audit": {
+            "lora_B_nonzero_at_step": 1,
+            "active_router_grad_steps": 7,
+            "final_drift_from_step0": {
+              "GateL_drift_max": 0.0015181973576545715,
+              "task_emb_drift_max": 0.0014578402042388916,
+              "lora_A_first_drift_max": 0.0013721007853746414,
+              "lora_B_first_drift_max": 0.002210883889347315,
+              "P_drift_max": 0.0009362697601318359,
+              "W1_tU_drift_max": 0.0011910125613212585,
+              "W1_diff_drift_max": 0.0011223480105400085,
+              "W1_flag_drift_max": 0.0007565021514892578,
+              "W2_drift_max": 0.0014976361999288201
+            },
+            "logged_losses": [
+              11.9118,
+              11.9217,
+              11.9216,
+              11.9162,
+              11.936,
+              11.8938,
+              11.9152,
+              11.9206
+            ],
+            "peak_cuda_allocated_gib": 0.0,
+            "peak_cuda_reserved_gib": 0.0
+          },
+          "mini_4epoch_live_reload_audit": {
+            "mmoe_layer_count": 14,
+            "autocast_alpha_delta": 0.0,
+            "autocast_expert_multiplier_delta": 0.0,
+            "pure_reply_fallback_diff": 0.0,
+            "parent_swap_alpha_diff": 0.0009859353303909302,
+            "longest_seq_tokens": 469,
+            "longest_seq_loss": 12.121992111206055,
+            "longest_seq_peak_cuda_gib": 0.0
+          },
+          "simulated_46776_planned_dirs": [
+            "ep1_checkpoint-2923",
+            "ep2_checkpoint-5847",
+            "ep3_checkpoint-8770",
+            "ep4_checkpoint-11692"
+          ],
+          "single_ep4_planned_dir": "ep4_checkpoint-11692",
+          "ep4_endpoint_status": "CONFIRMATORY_PRIMARY_EPOCH_4",
+          "ep2_exploratory_status": "EXPLORATORY_DIAGNOSTIC_EPOCH_2_NON_CONFIRMATORY",
+          "baseline_predicted_parent_bucket_fp": {
+            "pred_target_in_parent": {
+              "pred": 55,
+              "tp": 25,
+              "fp": 30,
+              "fp_rate_pct": 54.5455,
+              "precision_pct": 45.4545
+            },
+            "pred_aspect_in_parent": {
+              "pred": 7,
+              "tp": 3,
+              "fp": 4,
+              "fp_rate_pct": 57.1429,
+              "precision_pct": 42.8571
+            },
+            "pred_union_in_parent": {
+              "pred": 59,
+              "tp": 28,
+              "fp": 31,
+              "fp_rate_pct": 52.5424,
+              "precision_pct": 47.4576
+            }
+          },
+          "lifecycle_negative_guards": {
+            "bare_root_rejected": "ValueError: Refusing to evaluate bare directory C:\\Users\\namer\\AppData\\Local\\Temp\\tmp706hht2m\\autodl-tmp\\tacomoe-runs-2026\\bare_root_only without checkpoint-<step> sub-checkpoints (root adapter cannot determine true epoch and may shadow per-epoch checkpoints).",
+            "wrong_expected_mode_rejected": "ValueError: training_manifest.json route_mode='C' != expected 'B' (C:\\Users\\namer\\AppData\\Local\\Temp\\tmp706hht2m\\autodl-tmp\\tacomoe-runs-2026\\sim-46776-steps-run\\training_manifest.json).",
+            "missing_epoch_rejected": "ValueError: Incomplete or out-of-order epoch checkpoints in C:\\Users\\namer\\AppData\\Local\\Temp\\tmp706hht2m\\autodl-tmp\\tacomoe-runs-2026\\missing_ep3_run: expected epochs [1, 2, 3, 4], got [1, 2, 4] (['checkpoint-2923', 'checkpoint-5847', 'checkpoint-11692']).",
+            "duplicate_epoch_rejected": "ValueError: Duplicate epoch 2 across checkpoints checkpoint-5847 and checkpoint-8770 in C:\\Users\\namer\\AppData\\Local\\Temp\\tmp706hht2m\\autodl-tmp\\tacomoe-runs-2026\\dup_ep2_run.",
+            "incomplete_747_predictions_rejected": "ValueError: Incomplete or excess raw predictions in C:\\Users\\namer\\AppData\\Local\\Temp\\tmp706hht2m\\autodl-tmp\\tacomoe-runs-2026\\pred_747.json: expected 748 rows, got 747.",
+            "test_path_rejected": "ValueError: Forbidden test dataset access for unit_check: data\\en\\task\\test.json",
+            "duplicate_arm_file_rejected": "ValueError: pred-a, pred-b, and pred-c must point to three distinct prediction files!",
+            "cross_epoch_mixing_rejected": "ValueError: Group C manifest epoch=2 != expected epoch 4 (cross-epoch mixing is forbidden).",
+            "exploratory_epoch_without_flag_rejected": "ValueError: Frozen Phase-1 primary endpoint is Epoch 4 (got expected_epoch=2). Pass --allow-exploratory-epoch explicitly for non-confirmatory diagnostic comparison of Epochs 1..3.",
+            "swapped_arm_mode_rejected": "ValueError: Group B input C:\\Users\\namer\\AppData\\Local\\Temp\\tmp706hht2m\\autodl-tmp\\tacomoe-runs-2026\\eval_C\\ep4_checkpoint-11692\\valid_pred_diaasq.json actually comes from route_mode='C'!"
+          }
+        },
+        "static_script_hygiene": {
+          "train_route_abc.sh": {
+            "pure_lf": true,
+            "no_bom": true,
+            "no_inline_python_c": true
+          },
+          "eval_route_valid.sh": {
+            "pure_lf": true,
+            "no_bom": true,
+            "no_inline_python_c": true
+          },
+          "smoke_route_valid_only.sh": {
+            "pure_lf": true,
+            "no_bom": true,
+            "no_inline_python_c": true
+          },
+          "route_artifact_mgr.py": {
+            "zero_assert_statements": true
+          },
+          "gpu_smoke_verify.py": {
+            "zero_assert_statements": true
+          },
+          "compare_route_valid.py": {
+            "zero_assert_statements": true
+          }
+        }
+      }
+    }
+  },
+  "dataset_scan_105k": {
+    "en/train": {
+      "max_orig_prompt_tokens": 844,
+      "boundary_and_trunc_stats": {
+        "left_space_merged_kept": 74487,
+        "right_newline_merged_kept": 44065,
+        "valid_span": 77658
+      },
+      "per_task": {
+        "aspect-opinion": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "aspects": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "opinions": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "quadruples": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "reply": {
+          "total": 5147,
+          "curr_fallback": 5147,
+          "no_parent_root_or_reply": 5147
+        },
+        "target-aspect": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "target-opinion": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "targets": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        }
+      }
+    },
+    "en/valid": {
+      "max_orig_prompt_tokens": 736,
+      "boundary_and_trunc_stats": {
+        "left_space_merged_kept": 9499,
+        "right_newline_merged_kept": 5579,
+        "valid_span": 9772
+      },
+      "per_task": {
+        "aspect-opinion": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "aspects": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "opinions": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "quadruples": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "reply": {
+          "total": 648,
+          "curr_fallback": 648,
+          "no_parent_root_or_reply": 648
+        },
+        "target-aspect": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "target-opinion": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "targets": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        }
+      }
+    },
+    "zh/train": {
+      "max_orig_prompt_tokens": 699,
+      "boundary_and_trunc_stats": {
+        "right_newline_merged_kept": 35147,
+        "valid_span": 77658,
+        "left_prefix_glued_excluded": 91
+      },
+      "per_task": {
+        "aspect-opinion": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "aspects": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "opinions": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "quadruples": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "reply": {
+          "total": 5147,
+          "curr_fallback": 5147,
+          "no_parent_root_or_reply": 5147
+        },
+        "target-aspect": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "target-opinion": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        },
+        "targets": {
+          "total": 5947,
+          "curr_valid": 5947,
+          "no_parent_root_or_reply": 800,
+          "parent_valid": 5147
+        }
+      }
+    },
+    "zh/valid": {
+      "max_orig_prompt_tokens": 642,
+      "boundary_and_trunc_stats": {
+        "right_newline_merged_kept": 4151,
+        "valid_span": 9772
+      },
+      "per_task": {
+        "aspect-opinion": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "aspects": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "opinions": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "quadruples": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "reply": {
+          "total": 648,
+          "curr_fallback": 648,
+          "no_parent_root_or_reply": 648
+        },
+        "target-aspect": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "target-opinion": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        },
+        "targets": {
+          "total": 748,
+          "curr_valid": 748,
+          "no_parent_root_or_reply": 100,
+          "parent_valid": 648
+        }
+      }
+    }
+  }
+}

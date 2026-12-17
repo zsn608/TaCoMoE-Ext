@@ -1,0 +1,214 @@
+{
+  "split": "English valid",
+  "count": 2244,
+  "generation_seconds": 859.88,
+  "predictions": "/root/autodl-tmp/TaCoMoE/results/valid_pairs_2ns90rtz/test_predictions.json",
+  "diagnostics": {
+    "ao_decisions": {
+      "no_matching_pair": 273,
+      "filled": 26,
+      "ambiguous": 6
+    },
+    "parse": {
+      "TA": {
+        "utterances": 748,
+        "none": 474,
+        "resolved_pair": 498,
+        "unresolved_pair": 4
+      },
+      "TO": {
+        "utterances": 748,
+        "none": 335,
+        "resolved_pair": 745,
+        "unresolved_pair": 8
+      },
+      "AO": {
+        "utterances": 748,
+        "none": 486,
+        "resolved_pair": 445,
+        "unresolved_pair": 1
+      }
+    }
+  },
+  "baseline": {
+    "quad": {
+      "P": 46.8817,
+      "R": 39.2793,
+      "F1": 42.7451
+    },
+    "intra": {
+      "P": 48.6631,
+      "R": 43.026,
+      "F1": 45.6713
+    },
+    "inter": {
+      "P": 39.5604,
+      "R": 27.2727,
+      "F1": 32.287
+    }
+  },
+  "arms": {
+    "same_output": {
+      "added_tp": 2,
+      "added_fp": 0,
+      "removed_tp": 0,
+      "removed_fp": 0,
+      "correct_implicit_lost": 0,
+      "docs_gained_tp": 2,
+      "docs_removed_fp": 0,
+      "pred": 467,
+      "tp": 220,
+      "fp": 247,
+      "fn": 335,
+      "delta_micro_f1": 0.3077,
+      "paired_dialogue_bootstrap_95": [
+        0.0,
+        0.7843
+      ],
+      "metrics": {
+        "quad": {
+          "P": 47.1092,
+          "R": 39.6396,
+          "F1": 43.0528
+        },
+        "intra": {
+          "P": 48.9362,
+          "R": 43.4988,
+          "F1": 46.0576
+        },
+        "inter": {
+          "P": 39.5604,
+          "R": 27.2727,
+          "F1": 32.287
+        }
+      }
+    },
+    "AO": {
+      "added_tp": 6,
+      "added_fp": 20,
+      "removed_tp": 0,
+      "removed_fp": 0,
+      "correct_implicit_lost": 0,
+      "docs_gained_tp": 6,
+      "docs_removed_fp": 0,
+      "pred": 491,
+      "tp": 224,
+      "fp": 267,
+      "fn": 331,
+      "delta_micro_f1": 0.0847,
+      "paired_dialogue_bootstrap_95": [
+        -0.713,
+        0.9147
+      ],
+      "metrics": {
+        "quad": {
+          "P": 45.6212,
+          "R": 40.3604,
+          "F1": 42.8298
+        },
+        "intra": {
+          "P": 47.5949,
+          "R": 44.4444,
+          "F1": 45.9658
+        },
+        "inter": {
+          "P": 37.5,
+          "R": 27.2727,
+          "F1": 31.5789
+        }
+      }
+    },
+    "AO_TA": {
+      "added_tp": 2,
+      "added_fp": 13,
+      "removed_tp": 0,
+      "removed_fp": 0,
+      "correct_implicit_lost": 0,
+      "docs_gained_tp": 2,
+      "docs_removed_fp": 0,
+      "pred": 480,
+      "tp": 220,
+      "fp": 260,
+      "fn": 335,
+      "delta_micro_f1": -0.233,
+      "paired_dialogue_bootstrap_95": [
+        -0.7608,
+        0.3676
+      ],
+      "metrics": {
+        "quad": {
+          "P": 45.8333,
+          "R": 39.6396,
+          "F1": 42.5121
+        },
+        "intra": {
+          "P": 47.6684,
+          "R": 43.4988,
+          "F1": 45.4883
+        },
+        "inter": {
+          "P": 38.2979,
+          "R": 27.2727,
+          "F1": 31.8584
+        }
+      }
+    },
+    "filter_only": {
+      "added_tp": 0,
+      "added_fp": 0,
+      "removed_tp": 19,
+      "removed_fp": 49,
+      "correct_implicit_lost": 0,
+      "docs_gained_tp": 0,
+      "docs_removed_fp": 26,
+      "pred": 397,
+      "tp": 199,
+      "fp": 198,
+      "fn": 356,
+      "delta_micro_f1": -0.9384,
+      "paired_dialogue_bootstrap_95": [
+        -2.9407,
+        0.6809
+      ],
+      "metrics": {
+        "quad": {
+          "P": 50.1259,
+          "R": 35.8559,
+          "F1": 41.8067
+        },
+        "intra": {
+          "P": 51.8634,
+          "R": 39.4799,
+          "F1": 44.8322
+        },
+        "inter": {
+          "P": 42.6667,
+          "R": 24.2424,
+          "F1": 30.9179
+        }
+      }
+    }
+  },
+  "support_Quad": {
+    "0": {
+      "tp": 4,
+      "fp": 15
+    },
+    "1": {
+      "tp": 15,
+      "fp": 34
+    },
+    "2": {
+      "tp": 29,
+      "fp": 68
+    },
+    "3": {
+      "tp": 168,
+      "fp": 126
+    },
+    "unknown": {
+      "tp": 2,
+      "fp": 4
+    }
+  }
+}

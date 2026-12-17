@@ -1,0 +1,11162 @@
+[
+  {
+    "doc_id": "0002",
+    "utt_id": 1,
+    "quad": [
+      30,
+      31,
+      35,
+      36,
+      32,
+      33,
+      "pos",
+      "iPhone",
+      "processor",
+      "excellent"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 1,
+    "quad": [
+      30,
+      31,
+      37,
+      38,
+      32,
+      33,
+      "pos",
+      "iPhone",
+      "iOS",
+      "excellent"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 1,
+    "quad": [
+      45,
+      46,
+      40,
+      41,
+      43,
+      44,
+      "neg",
+      "Android",
+      "others",
+      "beaten"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 1,
+    "quad": [
+      30,
+      31,
+      40,
+      41,
+      43,
+      44,
+      "pos",
+      "iPhone",
+      "others",
+      "beaten"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 2,
+    "quad": [
+      30,
+      31,
+      52,
+      53,
+      54,
+      55,
+      "pos",
+      "iPhone",
+      "Sales",
+      "beat"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 4,
+    "quad": [
+      140,
+      141,
+      145,
+      146,
+      130,
+      133,
+      "other",
+      "Xiaomi",
+      "photos",
+      "can't comment"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 4,
+    "quad": [
+      169,
+      171,
+      163,
+      164,
+      172,
+      173,
+      "neg",
+      "Mi 11",
+      "photo",
+      "blurry"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 7,
+    "quad": [
+      236,
+      237,
+      231,
+      232,
+      233,
+      234,
+      "pos",
+      "iPhone",
+      "experience",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0002",
+    "utt_id": 7,
+    "quad": [
+      248,
+      249,
+      245,
+      246,
+      243,
+      244,
+      "neg",
+      "iPhone",
+      "system",
+      "backward"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 0,
+    "quad": [
+      1,
+      2,
+      2,
+      3,
+      5,
+      7,
+      "pos",
+      "10U",
+      "telephoto",
+      "not outdated"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 2,
+    "quad": [
+      25,
+      26,
+      30,
+      35,
+      37,
+      39,
+      "neg",
+      "10u",
+      "5x telephoto in the video",
+      "chopped off"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 4,
+    "quad": [
+      91,
+      92,
+      88,
+      90,
+      81,
+      83,
+      "other",
+      "12",
+      "telephoto solution",
+      "How good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 7,
+    "quad": [
+      158,
+      160,
+      155,
+      157,
+      162,
+      163,
+      "neg",
+      "11u",
+      "potential telephoto",
+      "worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 7,
+    "quad": [
+      164,
+      165,
+      155,
+      157,
+      162,
+      163,
+      "pos",
+      "10U",
+      "potential telephoto",
+      "worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 8,
+    "quad": [
+      172,
+      173,
+      175,
+      177,
+      167,
+      170,
+      "neg",
+      "Xiaomi",
+      "color grading",
+      "most confusing thing"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 8,
+    "quad": [
+      178,
+      179,
+      188,
+      190,
+      191,
+      193,
+      "neg",
+      "10Ultra",
+      "5x telephoto",
+      "forcibly whitened"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 8,
+    "quad": [
+      178,
+      179,
+      180,
+      182,
+      183,
+      185,
+      "pos",
+      "10Ultra",
+      "2x shot",
+      "very real"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0012",
+    "utt_id": 9,
+    "quad": [
+      172,
+      173,
+      198,
+      199,
+      200,
+      202,
+      "neg",
+      "Xiaomi",
+      "aperture",
+      "relatively small"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0022",
+    "utt_id": 2,
+    "quad": [
+      24,
+      25,
+      30,
+      32,
+      32,
+      37,
+      "neg",
+      "Iqoo9",
+      "plastic bracket",
+      "made me want to vomit"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0022",
+    "utt_id": 6,
+    "quad": [
+      105,
+      106,
+      107,
+      109,
+      113,
+      117,
+      "pos",
+      "Apple",
+      "battery life",
+      "best in the world"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0022",
+    "utt_id": 6,
+    "quad": [
+      148,
+      149,
+      152,
+      154,
+      155,
+      156,
+      "neg",
+      "Android",
+      "battery life",
+      "worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0022",
+    "utt_id": 7,
+    "quad": [
+      178,
+      180,
+      180,
+      181,
+      182,
+      183,
+      "pos",
+      "Magic V",
+      "screen",
+      "pretty"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0032",
+    "utt_id": 0,
+    "quad": [
+      6,
+      8,
+      4,
+      5,
+      13,
+      15,
+      "neg",
+      "Redmi Note10P",
+      "battery",
+      "not durable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0032",
+    "utt_id": 2,
+    "quad": [
+      6,
+      8,
+      26,
+      27,
+      28,
+      29,
+      "pos",
+      "Redmi Note10P",
+      "heat",
+      "okay"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0032",
+    "utt_id": 4,
+    "quad": [
+      6,
+      8,
+      77,
+      78,
+      79,
+      81,
+      "neg",
+      "Redmi Note10P",
+      "chip",
+      "too consuming"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0032",
+    "utt_id": 5,
+    "quad": [
+      113,
+      114,
+      114,
+      115,
+      110,
+      111,
+      "neg",
+      "Xiaomi",
+      "battery",
+      "shrinkage"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 1,
+    "quad": [
+      74,
+      75,
+      101,
+      103,
+      105,
+      106,
+      "pos",
+      "Samsung",
+      "screen quality",
+      "awesome"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 1,
+    "quad": [
+      74,
+      75,
+      109,
+      110,
+      111,
+      115,
+      "other",
+      "Samsung",
+      "price",
+      "not to be said"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 1,
+    "quad": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      80,
+      "neg",
+      "Samsung",
+      "technology",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 1,
+    "quad": [
+      74,
+      75,
+      85,
+      87,
+      89,
+      90,
+      "neg",
+      "Samsung",
+      "cpu physique",
+      "unstable"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 1,
+    "quad": [
+      74,
+      75,
+      30,
+      32,
+      33,
+      37,
+      "neg",
+      "Samsung",
+      "game performance",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 1,
+    "quad": [
+      38,
+      39,
+      30,
+      32,
+      33,
+      37,
+      "pos",
+      "865",
+      "game performance",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 3,
+    "quad": [
+      145,
+      146,
+      153,
+      155,
+      156,
+      158,
+      "neg",
+      "16",
+      "battery life",
+      "running out"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0052",
+    "utt_id": 5,
+    "quad": [
+      240,
+      242,
+      234,
+      236,
+      238,
+      239,
+      "pos",
+      "2K",
+      "battery life",
+      "best"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 0,
+    "quad": [
+      13,
+      15,
+      23,
+      24,
+      24,
+      25,
+      "pos",
+      "Xiaomi 6",
+      "look",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 0,
+    "quad": [
+      16,
+      18,
+      23,
+      24,
+      24,
+      25,
+      "pos",
+      "Xiaomi Note3",
+      "look",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 0,
+    "quad": [
+      19,
+      20,
+      23,
+      24,
+      24,
+      25,
+      "pos",
+      "10U",
+      "look",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 0,
+    "quad": [
+      21,
+      23,
+      23,
+      24,
+      24,
+      25,
+      "pos",
+      "11 U",
+      "look",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 1,
+    "quad": [
+      34,
+      36,
+      32,
+      33,
+      36,
+      39,
+      "other",
+      "Xiaomi 11u",
+      "camera",
+      "good-looking"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 2,
+    "quad": [
+      64,
+      66,
+      77,
+      78,
+      73,
+      76,
+      "neg",
+      "mate40 series",
+      "cameras",
+      "don't like"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 5,
+    "quad": [
+      119,
+      121,
+      132,
+      133,
+      134,
+      135,
+      "other",
+      "Xiaomi Note2",
+      "feel",
+      "okay"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 5,
+    "quad": [
+      119,
+      121,
+      137,
+      139,
+      140,
+      141,
+      "other",
+      "Xiaomi Note2",
+      "color matching",
+      "okay"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 5,
+    "quad": [
+      119,
+      121,
+      144,
+      146,
+      147,
+      149,
+      "neg",
+      "Xiaomi Note2",
+      "rear camera",
+      "not good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 6,
+    "quad": [
+      159,
+      160,
+      166,
+      167,
+      168,
+      172,
+      "neg",
+      "10U",
+      "fingerprint",
+      "can't stand it"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0062",
+    "utt_id": 6,
+    "quad": [
+      159,
+      160,
+      162,
+      163,
+      163,
+      164,
+      "pos",
+      "10U",
+      "looks",
+      "good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0072",
+    "utt_id": 1,
+    "quad": [
+      43,
+      45,
+      41,
+      42,
+      47,
+      49,
+      "pos",
+      "real me",
+      "appearance",
+      "best looking"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0072",
+    "utt_id": 2,
+    "quad": [
+      83,
+      85,
+      87,
+      88,
+      86,
+      87,
+      "pos",
+      "x2 pro",
+      "appearance",
+      "immortal"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0072",
+    "utt_id": 3,
+    "quad": [
+      75,
+      77,
+      96,
+      98,
+      93,
+      94,
+      "neg",
+      "find series",
+      "camera module",
+      "lack"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0072",
+    "utt_id": 6,
+    "quad": [
+      109,
+      110,
+      135,
+      138,
+      139,
+      140,
+      "pos",
+      "9P",
+      "color of photos",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0082",
+    "utt_id": 4,
+    "quad": [
+      34,
+      35,
+      36,
+      37,
+      41,
+      43,
+      "pos",
+      "4",
+      "texture",
+      "very good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0082",
+    "utt_id": 5,
+    "quad": [
+      34,
+      35,
+      51,
+      55,
+      57,
+      60,
+      "neg",
+      "4",
+      "quality of the screen",
+      "a little worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 0,
+    "quad": [
+      22,
+      23,
+      66,
+      68,
+      76,
+      77,
+      "neg",
+      "11pro",
+      "charging speed",
+      "slow"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 0,
+    "quad": [
+      70,
+      72,
+      66,
+      68,
+      76,
+      77,
+      "neg",
+      "11 series",
+      "charging speed",
+      "slow"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 1,
+    "quad": [
+      82,
+      83,
+      86,
+      87,
+      84,
+      85,
+      "pos",
+      "11",
+      "charge",
+      "fast"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 1,
+    "quad": [
+      82,
+      83,
+      93,
+      95,
+      88,
+      92,
+      "pos",
+      "11",
+      "playing games",
+      "doesn't get hot"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 1,
+    "quad": [
+      82,
+      83,
+      110,
+      111,
+      99,
+      104,
+      "neg",
+      "11",
+      "system",
+      "haven't opened the album"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 1,
+    "quad": [
+      70,
+      71,
+      115,
+      116,
+      116,
+      123,
+      "neg",
+      "11",
+      "game",
+      "suddenly drops to more than ten frames"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 2,
+    "quad": [
+      70,
+      72,
+      165,
+      167,
+      168,
+      171,
+      "neg",
+      "11 series",
+      "playing games",
+      "not very good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 5,
+    "quad": [
+      229,
+      230,
+      230,
+      231,
+      232,
+      234,
+      "neg",
+      "11U",
+      "telephoto",
+      "cut into"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 5,
+    "quad": [
+      229,
+      230,
+      239,
+      240,
+      240,
+      244,
+      "neg",
+      "11U",
+      "focus",
+      "can't be focused"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 7,
+    "quad": [
+      337,
+      338,
+      335,
+      336,
+      340,
+      341,
+      "neg",
+      "11",
+      "charging",
+      "slow"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0092",
+    "utt_id": 8,
+    "quad": [
+      365,
+      366,
+      363,
+      364,
+      368,
+      369,
+      "neg",
+      "11",
+      "photos",
+      "deteriorated"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0102",
+    "utt_id": 5,
+    "quad": [
+      112,
+      113,
+      116,
+      117,
+      117,
+      118,
+      "pos",
+      "mix",
+      "feels",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0102",
+    "utt_id": 5,
+    "quad": [
+      112,
+      113,
+      138,
+      140,
+      141,
+      142,
+      "other",
+      "mix",
+      "battery life",
+      "okay"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0112",
+    "utt_id": 0,
+    "quad": [
+      3,
+      4,
+      8,
+      10,
+      5,
+      7,
+      "neg",
+      "Note11pro",
+      "taking pictures",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0112",
+    "utt_id": 2,
+    "quad": [
+      19,
+      20,
+      34,
+      35,
+      36,
+      37,
+      "neg",
+      "Note11pro",
+      "Algorith",
+      "sucks"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0122",
+    "utt_id": 0,
+    "quad": [
+      24,
+      25,
+      30,
+      31,
+      32,
+      34,
+      "neg",
+      "Huawei",
+      "system",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0132",
+    "utt_id": 1,
+    "quad": [
+      4,
+      5,
+      5,
+      7,
+      10,
+      13,
+      "pos",
+      "Xiaomi",
+      "Taking pictures",
+      "a lot better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0132",
+    "utt_id": 1,
+    "quad": [
+      4,
+      5,
+      8,
+      9,
+      10,
+      13,
+      "pos",
+      "Xiaomi",
+      "charging",
+      "a lot better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0142",
+    "utt_id": 2,
+    "quad": [
+      24,
+      25,
+      26,
+      27,
+      32,
+      34,
+      "pos",
+      "Honor",
+      "quality",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0142",
+    "utt_id": 2,
+    "quad": [
+      24,
+      25,
+      28,
+      31,
+      32,
+      34,
+      "pos",
+      "Honor",
+      "after-sales",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0142",
+    "utt_id": 2,
+    "quad": [
+      35,
+      36,
+      26,
+      27,
+      32,
+      34,
+      "neg",
+      "Xiaomi",
+      "quality",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0142",
+    "utt_id": 2,
+    "quad": [
+      35,
+      36,
+      28,
+      31,
+      32,
+      34,
+      "neg",
+      "Xiaomi",
+      "after-sales",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0142",
+    "utt_id": 3,
+    "quad": [
+      45,
+      46,
+      41,
+      42,
+      52,
+      54,
+      "pos",
+      "Xiaomi",
+      "texture",
+      "not bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0142",
+    "utt_id": 3,
+    "quad": [
+      45,
+      46,
+      43,
+      44,
+      52,
+      54,
+      "pos",
+      "Xiaomi",
+      "quality",
+      "not bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0142",
+    "utt_id": 5,
+    "quad": [
+      113,
+      114,
+      109,
+      111,
+      115,
+      116,
+      "neg",
+      "12U",
+      "release time",
+      "wrong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0152",
+    "utt_id": 3,
+    "quad": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      "pos",
+      "Meizu",
+      "system",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0152",
+    "utt_id": 6,
+    "quad": [
+      5,
+      7,
+      131,
+      133,
+      130,
+      131,
+      "pos",
+      "noblue 10",
+      "battery life",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 0,
+    "quad": [
+      3,
+      4,
+      7,
+      10,
+      15,
+      16,
+      "other",
+      "Android",
+      "night view mode",
+      "leftovers"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 1,
+    "quad": [
+      25,
+      26,
+      30,
+      31,
+      33,
+      34,
+      "pos",
+      "iPhone",
+      "video",
+      "first"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 1,
+    "quad": [
+      25,
+      26,
+      28,
+      29,
+      26,
+      28,
+      "neg",
+      "iPhone",
+      "photography",
+      "put aside"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 2,
+    "quad": [
+      38,
+      39,
+      39,
+      40,
+      42,
+      43,
+      "pos",
+      "Apple",
+      "video",
+      "first"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 2,
+    "quad": [
+      85,
+      86,
+      82,
+      84,
+      88,
+      89,
+      "neg",
+      "Apple",
+      "take photos",
+      "overtaken"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 2,
+    "quad": [
+      90,
+      91,
+      82,
+      84,
+      88,
+      89,
+      "pos",
+      "Android",
+      "take photos",
+      "overtaken"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 2,
+    "quad": [
+      66,
+      67,
+      63,
+      65,
+      68,
+      70,
+      "neg",
+      "888",
+      "computing power",
+      "not good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0162",
+    "utt_id": 4,
+    "quad": [
+      139,
+      140,
+      134,
+      137,
+      144,
+      146,
+      "neg",
+      "Android",
+      "night scene mode",
+      "very poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0172",
+    "utt_id": 4,
+    "quad": [
+      63,
+      65,
+      65,
+      66,
+      67,
+      69,
+      "neg",
+      "K series",
+      "images",
+      "no good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0172",
+    "utt_id": 5,
+    "quad": [
+      93,
+      94,
+      86,
+      87,
+      88,
+      90,
+      "pos",
+      "redmi",
+      "image",
+      "not bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 1,
+    "quad": [
+      37,
+      38,
+      41,
+      42,
+      40,
+      41,
+      "pos",
+      "P40Pro",
+      "slide",
+      "best"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 1,
+    "quad": [
+      60,
+      62,
+      62,
+      66,
+      66,
+      67,
+      "pos",
+      "Xiaomi 10PRO",
+      "slides up and down",
+      "faster"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 1,
+    "quad": [
+      37,
+      38,
+      51,
+      53,
+      54,
+      55,
+      "pos",
+      "P40Pro",
+      "refresh rate",
+      "higher"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 1,
+    "quad": [
+      56,
+      58,
+      51,
+      53,
+      54,
+      55,
+      "neg",
+      "Xiaomi 10Pro",
+      "refresh rate",
+      "higher"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 2,
+    "quad": [
+      120,
+      121,
+      117,
+      119,
+      122,
+      124,
+      "pos",
+      "Xiaomi",
+      "UI interaction",
+      "more humane"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 2,
+    "quad": [
+      120,
+      121,
+      126,
+      127,
+      128,
+      130,
+      "pos",
+      "Xiaomi",
+      "functions",
+      "more convenient"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 2,
+    "quad": [
+      147,
+      148,
+      157,
+      161,
+      152,
+      154,
+      "pos",
+      "P40",
+      "low-column sliding",
+      "a lot"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 5,
+    "quad": [
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      "neg",
+      "Huawei",
+      "UI",
+      "ugly"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0182",
+    "utt_id": 5,
+    "quad": [
+      288,
+      289,
+      295,
+      297,
+      298,
+      300,
+      "neg",
+      "Huawei",
+      "operational experiences",
+      "relatively bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0192",
+    "utt_id": 1,
+    "quad": [
+      17,
+      18,
+      18,
+      19,
+      21,
+      22,
+      "neg",
+      "Apple",
+      "system",
+      "garbage"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0192",
+    "utt_id": 5,
+    "quad": [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      "pos",
+      "apple",
+      "system",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0192",
+    "utt_id": 5,
+    "quad": [
+      100,
+      101,
+      102,
+      103,
+      98,
+      99,
+      "pos",
+      "Xiaomi",
+      "charging",
+      "advantages"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0192",
+    "utt_id": 5,
+    "quad": [
+      100,
+      101,
+      104,
+      105,
+      98,
+      99,
+      "pos",
+      "Xiaomi",
+      "performance",
+      "advantages"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0192",
+    "utt_id": 5,
+    "quad": [
+      100,
+      101,
+      106,
+      107,
+      98,
+      99,
+      "pos",
+      "Xiaomi",
+      "photography",
+      "advantages"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0192",
+    "utt_id": 5,
+    "quad": [
+      100,
+      101,
+      109,
+      110,
+      98,
+      99,
+      "pos",
+      "Xiaomi",
+      "price",
+      "advantages"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0202",
+    "utt_id": 1,
+    "quad": [
+      99,
+      101,
+      104,
+      106,
+      107,
+      109,
+      "neg",
+      "Honor 30",
+      "night scene",
+      "much worse"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0202",
+    "utt_id": 1,
+    "quad": [
+      78,
+      79,
+      104,
+      106,
+      107,
+      109,
+      "pos",
+      "Xiaomi",
+      "night scene",
+      "much worse"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0202",
+    "utt_id": 1,
+    "quad": [
+      119,
+      121,
+      125,
+      126,
+      129,
+      132,
+      "pos",
+      "Honor 30",
+      "algorithm",
+      "so much better"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0202",
+    "utt_id": 1,
+    "quad": [
+      127,
+      128,
+      125,
+      126,
+      129,
+      132,
+      "pos",
+      "Huawei",
+      "algorithm",
+      "so much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0202",
+    "utt_id": 1,
+    "quad": [
+      163,
+      165,
+      161,
+      162,
+      157,
+      161,
+      "neg",
+      "Xiaomi 9",
+      "optimization",
+      "Where did the good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0202",
+    "utt_id": 2,
+    "quad": [
+      170,
+      172,
+      189,
+      191,
+      188,
+      189,
+      "neg",
+      "Mi 9",
+      "battery life",
+      "worst"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 1,
+    "quad": [
+      107,
+      108,
+      110,
+      112,
+      112,
+      113,
+      "other",
+      "Xiaomi",
+      "generate heat",
+      "seriously"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 4,
+    "quad": [
+      173,
+      175,
+      171,
+      172,
+      167,
+      170,
+      "neg",
+      "OnePlus 8",
+      "system",
+      "don't like"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 4,
+    "quad": [
+      173,
+      175,
+      181,
+      182,
+      184,
+      186,
+      "pos",
+      "OnePlus 8",
+      "feel",
+      "super high"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 4,
+    "quad": [
+      173,
+      175,
+      186,
+      188,
+      184,
+      186,
+      "pos",
+      "OnePlus 8",
+      "face value",
+      "super high"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 4,
+    "quad": [
+      173,
+      175,
+      193,
+      195,
+      191,
+      193,
+      "pos",
+      "OnePlus 8",
+      "linear motor",
+      "super cool"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 4,
+    "quad": [
+      173,
+      175,
+      197,
+      198,
+      200,
+      201,
+      "pos",
+      "OnePlus 8",
+      "system",
+      "okay"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 4,
+    "quad": [
+      173,
+      175,
+      197,
+      198,
+      204,
+      206,
+      "pos",
+      "OnePlus 8",
+      "system",
+      "quite smoothly"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 4,
+    "quad": [
+      173,
+      175,
+      197,
+      198,
+      210,
+      214,
+      "pos",
+      "OnePlus 8",
+      "system",
+      "very power-saving"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 5,
+    "quad": [
+      220,
+      222,
+      217,
+      219,
+      214,
+      216,
+      "other",
+      "OnePlus 8",
+      "battery life",
+      "How about"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 6,
+    "quad": [
+      220,
+      222,
+      217,
+      219,
+      224,
+      225,
+      "pos",
+      "OnePlus 8",
+      "battery life",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0232",
+    "utt_id": 1,
+    "quad": [
+      26,
+      27,
+      30,
+      32,
+      28,
+      29,
+      "pos",
+      "Apple",
+      "shoot video",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0232",
+    "utt_id": 1,
+    "quad": [
+      26,
+      27,
+      36,
+      38,
+      39,
+      43,
+      "pos",
+      "Apple",
+      "taking pictures",
+      "in front of you"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0242",
+    "utt_id": 2,
+    "quad": [
+      46,
+      47,
+      70,
+      71,
+      65,
+      68,
+      "neg",
+      "neo5",
+      "screen",
+      "don't like"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0242",
+    "utt_id": 4,
+    "quad": [
+      138,
+      140,
+      151,
+      152,
+      153,
+      155,
+      "neg",
+      "nex s",
+      "space",
+      "not enough"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0242",
+    "utt_id": 4,
+    "quad": [
+      180,
+      181,
+      185,
+      187,
+      192,
+      196,
+      "neg",
+      "nex s",
+      "playing games",
+      "a little more serious"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0242",
+    "utt_id": 4,
+    "quad": [
+      180,
+      181,
+      200,
+      201,
+      207,
+      209,
+      "neg",
+      "nex s",
+      "camera",
+      "much worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0242",
+    "utt_id": 4,
+    "quad": [
+      180,
+      181,
+      205,
+      206,
+      207,
+      209,
+      "neg",
+      "nex s",
+      "charging",
+      "much worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0252",
+    "utt_id": 2,
+    "quad": [
+      71,
+      72,
+      78,
+      80,
+      81,
+      84,
+      "pos",
+      "Samsung",
+      "quality control",
+      "not too bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0252",
+    "utt_id": 3,
+    "quad": [
+      98,
+      99,
+      99,
+      100,
+      102,
+      103,
+      "neg",
+      "s7",
+      "screen",
+      "bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0252",
+    "utt_id": 3,
+    "quad": [
+      115,
+      116,
+      113,
+      114,
+      117,
+      118,
+      "pos",
+      "matepad11",
+      "screen",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 0,
+    "quad": [
+      11,
+      12,
+      1,
+      3,
+      8,
+      9,
+      "pos",
+      "Apple",
+      "take pictures",
+      "look"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 1,
+    "quad": [
+      19,
+      20,
+      21,
+      22,
+      18,
+      19,
+      "pos",
+      "Apple",
+      "photos",
+      "compliment"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 2,
+    "quad": [
+      28,
+      29,
+      30,
+      31,
+      33,
+      34,
+      "pos",
+      "Apple",
+      "photography",
+      "strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 5,
+    "quad": [
+      73,
+      74,
+      72,
+      73,
+      76,
+      77,
+      "pos",
+      "Apple",
+      "video",
+      "stable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 5,
+    "quad": [
+      73,
+      74,
+      85,
+      87,
+      80,
+      84,
+      "other",
+      "Apple",
+      "taking pictures",
+      "don't feel much"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 6,
+    "quad": [
+      73,
+      74,
+      99,
+      100,
+      102,
+      103,
+      "pos",
+      "Apple",
+      "video",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 7,
+    "quad": [
+      109,
+      111,
+      116,
+      118,
+      112,
+      115,
+      "neg",
+      "Xiaomi 11u",
+      "taking pictures",
+      "not as good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 7,
+    "quad": [
+      120,
+      121,
+      124,
+      126,
+      122,
+      123,
+      "pos",
+      "Apple",
+      "playing games",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0262",
+    "utt_id": 7,
+    "quad": [
+      132,
+      134,
+      134,
+      135,
+      136,
+      140,
+      "neg",
+      "13 max",
+      "screen",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0272",
+    "utt_id": 6,
+    "quad": [
+      10,
+      11,
+      112,
+      113,
+      111,
+      112,
+      "pos",
+      "civi",
+      "looks",
+      "Good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0272",
+    "utt_id": 6,
+    "quad": [
+      10,
+      11,
+      115,
+      117,
+      114,
+      115,
+      "pos",
+      "civi",
+      "battery life",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0272",
+    "utt_id": 6,
+    "quad": [
+      10,
+      11,
+      127,
+      129,
+      129,
+      132,
+      "other",
+      "civi",
+      "screen effect",
+      "can be compared"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0282",
+    "utt_id": 4,
+    "quad": [
+      117,
+      119,
+      115,
+      116,
+      120,
+      122,
+      "pos",
+      "S22+",
+      "size",
+      "more suitable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0282",
+    "utt_id": 5,
+    "quad": [
+      150,
+      151,
+      151,
+      152,
+      153,
+      154,
+      "pos",
+      "22",
+      "feels",
+      "best"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0282",
+    "utt_id": 5,
+    "quad": [
+      150,
+      151,
+      163,
+      165,
+      166,
+      168,
+      "neg",
+      "22",
+      "battery capacity",
+      "too small"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0292",
+    "utt_id": 1,
+    "quad": [
+      0,
+      2,
+      17,
+      18,
+      16,
+      17,
+      "neg",
+      "Find X5",
+      "camera",
+      "suck"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0292",
+    "utt_id": 2,
+    "quad": [
+      24,
+      25,
+      27,
+      28,
+      29,
+      31,
+      "neg",
+      "Findx3Pro",
+      "camera",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0292",
+    "utt_id": 7,
+    "quad": [
+      0,
+      2,
+      150,
+      152,
+      147,
+      150,
+      "pos",
+      "Find X5",
+      "fast charge",
+      "not a bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0302",
+    "utt_id": 1,
+    "quad": [
+      16,
+      17,
+      28,
+      29,
+      29,
+      34,
+      "neg",
+      "mix4",
+      "camera",
+      "wouldn't be so bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0302",
+    "utt_id": 2,
+    "quad": [
+      41,
+      42,
+      42,
+      43,
+      43,
+      51,
+      "other",
+      "MIX4",
+      "camera",
+      "doesn't seem to be top-notch"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0302",
+    "utt_id": 2,
+    "quad": [
+      41,
+      42,
+      42,
+      43,
+      55,
+      57,
+      "other",
+      "MIX4",
+      "camera",
+      "not bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 0,
+    "quad": [
+      11,
+      12,
+      13,
+      15,
+      7,
+      11,
+      "pos",
+      "K40",
+      "play games",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 0,
+    "quad": [
+      2,
+      4,
+      13,
+      15,
+      7,
+      11,
+      "neg",
+      "Xiaomi 12",
+      "play games",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 1,
+    "quad": [
+      26,
+      27,
+      29,
+      31,
+      35,
+      37,
+      "pos",
+      "12Pro",
+      "battery life",
+      "obvious better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 1,
+    "quad": [
+      26,
+      27,
+      33,
+      34,
+      35,
+      37,
+      "pos",
+      "12Pro",
+      "photo",
+      "obvious better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 2,
+    "quad": [
+      55,
+      56,
+      76,
+      77,
+      72,
+      74,
+      "neg",
+      "11u",
+      "screen",
+      "very reluctant"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 3,
+    "quad": [
+      85,
+      86,
+      89,
+      90,
+      91,
+      92,
+      "other",
+      "11u",
+      "screen",
+      "similar"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 3,
+    "quad": [
+      93,
+      94,
+      89,
+      90,
+      91,
+      92,
+      "other",
+      "12pro",
+      "screen",
+      "similar"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 3,
+    "quad": [
+      85,
+      86,
+      106,
+      108,
+      109,
+      111,
+      "neg",
+      "11u",
+      "battery life",
+      "too different"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 3,
+    "quad": [
+      85,
+      86,
+      114,
+      115,
+      117,
+      120,
+      "pos",
+      "11u",
+      "photo",
+      "improved a lot"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 4,
+    "quad": [
+      2,
+      4,
+      127,
+      129,
+      130,
+      134,
+      "neg",
+      "Xiaomi 12",
+      "playing games",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 6,
+    "quad": [
+      197,
+      199,
+      193,
+      196,
+      204,
+      206,
+      "pos",
+      "Mi 6",
+      "King of Glory",
+      "without pressure"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 0,
+    "quad": [
+      5,
+      6,
+      19,
+      20,
+      2,
+      5,
+      "neg",
+      "Samsung",
+      "system",
+      "don't buy"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 4,
+    "quad": [
+      69,
+      70,
+      84,
+      85,
+      81,
+      87,
+      "other",
+      "note8",
+      "fluency",
+      "not felt the fluency is poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": null,
+      "AO": 1
+    },
+    "support": null,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 5,
+    "quad": [
+      69,
+      70,
+      132,
+      135,
+      141,
+      142,
+      "neg",
+      "note8",
+      "optimization of software",
+      "worst"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 5,
+    "quad": [
+      69,
+      70,
+      136,
+      137,
+      141,
+      142,
+      "neg",
+      "note8",
+      "Taobao",
+      "worst"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 5,
+    "quad": [
+      69,
+      70,
+      138,
+      139,
+      141,
+      142,
+      "neg",
+      "note8",
+      "Weibo",
+      "worst"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 5,
+    "quad": [
+      69,
+      70,
+      144,
+      145,
+      146,
+      148,
+      "neg",
+      "note8",
+      "WeChat",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0332",
+    "utt_id": 0,
+    "quad": [
+      19,
+      20,
+      14,
+      16,
+      20,
+      21,
+      "pos",
+      "note9Pro",
+      "taking pictures",
+      ">"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0332",
+    "utt_id": 0,
+    "quad": [
+      21,
+      22,
+      14,
+      16,
+      20,
+      21,
+      "neg",
+      "K40",
+      "taking pictures",
+      ">"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0332",
+    "utt_id": 0,
+    "quad": [
+      23,
+      24,
+      14,
+      16,
+      20,
+      21,
+      "neg",
+      "note10Pro",
+      "taking pictures",
+      ">"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0332",
+    "utt_id": 1,
+    "quad": [
+      29,
+      30,
+      26,
+      27,
+      32,
+      33,
+      "pos",
+      "k40",
+      "image",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0332",
+    "utt_id": 4,
+    "quad": [
+      64,
+      65,
+      70,
+      71,
+      68,
+      69,
+      "pos",
+      "k40",
+      "camera",
+      "optimized"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0332",
+    "utt_id": 4,
+    "quad": [
+      64,
+      65,
+      79,
+      80,
+      81,
+      82,
+      "pos",
+      "k40",
+      "imaging",
+      "ok"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0332",
+    "utt_id": 6,
+    "quad": [
+      113,
+      114,
+      108,
+      109,
+      110,
+      111,
+      "pos",
+      "k40",
+      "imaging",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0342",
+    "utt_id": 3,
+    "quad": [
+      62,
+      63,
+      58,
+      59,
+      64,
+      68,
+      "neg",
+      "k40",
+      "sensor",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0342",
+    "utt_id": 6,
+    "quad": [
+      120,
+      122,
+      118,
+      119,
+      123,
+      126,
+      "pos",
+      "Honor 60",
+      "sales",
+      "not be bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 0,
+    "quad": [
+      1,
+      4,
+      7,
+      8,
+      6,
+      7,
+      "pos",
+      "Master Explorer Edition",
+      "appearance",
+      "higher"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 0,
+    "quad": [
+      1,
+      4,
+      14,
+      15,
+      13,
+      14,
+      "pos",
+      "Master Explorer Edition",
+      "screen",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 0,
+    "quad": [
+      1,
+      4,
+      18,
+      19,
+      17,
+      18,
+      "pos",
+      "Master Explorer Edition",
+      "camera",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 0,
+    "quad": [
+      39,
+      41,
+      42,
+      43,
+      36,
+      37,
+      "pos",
+      "master e3",
+      "screen",
+      "transparent"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 0,
+    "quad": [
+      22,
+      24,
+      32,
+      33,
+      31,
+      32,
+      "neg",
+      "gt neo2",
+      "screen",
+      "hard"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 0,
+    "quad": [
+      39,
+      41,
+      48,
+      51,
+      47,
+      48,
+      "pos",
+      "master e3",
+      "look and feel",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 3,
+    "quad": [
+      252,
+      253,
+      248,
+      251,
+      255,
+      256,
+      "pos",
+      "e4",
+      "look and feel",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 3,
+    "quad": [
+      257,
+      258,
+      248,
+      251,
+      255,
+      256,
+      "neg",
+      "e3",
+      "look and feel",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 4,
+    "quad": [
+      265,
+      266,
+      285,
+      288,
+      288,
+      289,
+      "pos",
+      "e4",
+      "touch sampling rate",
+      "beats"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 4,
+    "quad": [
+      290,
+      292,
+      285,
+      288,
+      288,
+      289,
+      "neg",
+      "exploration version",
+      "touch sampling rate",
+      "beats"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0352",
+    "utt_id": 5,
+    "quad": [
+      311,
+      312,
+      313,
+      315,
+      320,
+      321,
+      "neg",
+      "10s",
+      "play games",
+      "sucks"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 5,
+    "quad": [
+      55,
+      56,
+      56,
+      57,
+      58,
+      60,
+      "neg",
+      "Nubia",
+      "system",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 6,
+    "quad": [
+      71,
+      72,
+      64,
+      65,
+      66,
+      68,
+      "neg",
+      "11u",
+      "processor",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 6,
+    "quad": [
+      90,
+      91,
+      88,
+      89,
+      87,
+      88,
+      "pos",
+      "12u",
+      "photos",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 6,
+    "quad": [
+      92,
+      93,
+      88,
+      89,
+      87,
+      88,
+      "pos",
+      "magic4",
+      "photos",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 7,
+    "quad": [
+      127,
+      128,
+      123,
+      124,
+      122,
+      123,
+      "pos",
+      "Huawei",
+      "cameras",
+      "strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 7,
+    "quad": [
+      132,
+      133,
+      123,
+      124,
+      122,
+      123,
+      "pos",
+      "Xiaomi",
+      "cameras",
+      "strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 9,
+    "quad": [
+      136,
+      137,
+      141,
+      143,
+      138,
+      140,
+      "pos",
+      "Apple",
+      "video recording",
+      "strong point"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0362",
+    "utt_id": 9,
+    "quad": [
+      136,
+      137,
+      147,
+      151,
+      153,
+      154,
+      "neg",
+      "Apple",
+      "bottom of taking pictures",
+      "bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0372",
+    "utt_id": 2,
+    "quad": [
+      35,
+      36,
+      39,
+      41,
+      43,
+      45,
+      "pos",
+      "Apple",
+      "shoot video",
+      "very strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0372",
+    "utt_id": 2,
+    "quad": [
+      35,
+      36,
+      47,
+      49,
+      58,
+      61,
+      "neg",
+      "Apple",
+      "taking pictures",
+      "not mention it"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0372",
+    "utt_id": 2,
+    "quad": [
+      35,
+      36,
+      51,
+      53,
+      58,
+      61,
+      "neg",
+      "Apple",
+      "night scenes",
+      "not mention it"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0372",
+    "utt_id": 3,
+    "quad": [
+      68,
+      69,
+      69,
+      70,
+      70,
+      72,
+      "pos",
+      "iPhone",
+      "camera",
+      "can boast"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0372",
+    "utt_id": 7,
+    "quad": [
+      112,
+      113,
+      113,
+      114,
+      111,
+      112,
+      "pos",
+      "iPhone",
+      "charging",
+      "beat"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0372",
+    "utt_id": 7,
+    "quad": [
+      112,
+      113,
+      115,
+      117,
+      111,
+      112,
+      "pos",
+      "iPhone",
+      "taking pictures",
+      "beat"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0382",
+    "utt_id": 0,
+    "quad": [
+      1,
+      2,
+      6,
+      8,
+      4,
+      5,
+      "pos",
+      "x70pro+",
+      "taking pictures",
+      "strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0382",
+    "utt_id": 0,
+    "quad": [
+      1,
+      2,
+      11,
+      12,
+      13,
+      15,
+      "neg",
+      "x70pro+",
+      "sales",
+      "too bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0382",
+    "utt_id": 1,
+    "quad": [
+      1,
+      2,
+      19,
+      24,
+      25,
+      27,
+      "neg",
+      "x70pro+",
+      "Taking pictures during the day",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0392",
+    "utt_id": 3,
+    "quad": [
+      59,
+      60,
+      60,
+      61,
+      61,
+      63,
+      "neg",
+      "Apple",
+      "feel",
+      "very uncomfortable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0402",
+    "utt_id": 0,
+    "quad": [
+      0,
+      2,
+      22,
+      23,
+      24,
+      25,
+      "pos",
+      "Meizu 18",
+      "feels",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0402",
+    "utt_id": 0,
+    "quad": [
+      0,
+      2,
+      27,
+      29,
+      30,
+      31,
+      "pos",
+      "Meizu 18",
+      "heat control",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0402",
+    "utt_id": 0,
+    "quad": [
+      46,
+      47,
+      38,
+      40,
+      44,
+      45,
+      "neg",
+      "Meizu",
+      "taking pictures",
+      "disadvantage"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0402",
+    "utt_id": 0,
+    "quad": [
+      0,
+      2,
+      55,
+      56,
+      64,
+      65,
+      "pos",
+      "Meizu 18",
+      "feel",
+      "amazing"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0402",
+    "utt_id": 0,
+    "quad": [
+      0,
+      2,
+      61,
+      62,
+      58,
+      59,
+      "pos",
+      "Meizu 18",
+      "system",
+      "smoothness"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0402",
+    "utt_id": 5,
+    "quad": [
+      0,
+      2,
+      205,
+      206,
+      207,
+      208,
+      "pos",
+      "Meizu 18",
+      "temperature",
+      "ok"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0412",
+    "utt_id": 2,
+    "quad": [
+      33,
+      34,
+      29,
+      31,
+      26,
+      27,
+      "other",
+      "11pro",
+      "battery life",
+      "How"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0412",
+    "utt_id": 3,
+    "quad": [
+      33,
+      34,
+      29,
+      31,
+      45,
+      46,
+      "other",
+      "11pro",
+      "battery life",
+      "average"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0422",
+    "utt_id": 0,
+    "quad": [
+      8,
+      9,
+      5,
+      7,
+      3,
+      4,
+      "pos",
+      "Xiaomi",
+      "stacking materials",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0422",
+    "utt_id": 1,
+    "quad": [
+      13,
+      14,
+      25,
+      27,
+      23,
+      24,
+      "pos",
+      "Xiaomi",
+      "take pictures",
+      "ok"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0422",
+    "utt_id": 1,
+    "quad": [
+      13,
+      14,
+      14,
+      15,
+      15,
+      19,
+      "neg",
+      "Xiaomi",
+      "miui",
+      "can't work well"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0422",
+    "utt_id": 5,
+    "quad": [
+      85,
+      86,
+      90,
+      92,
+      88,
+      89,
+      "pos",
+      "Xiaomi",
+      "stacking materials",
+      "good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0422",
+    "utt_id": 5,
+    "quad": [
+      97,
+      98,
+      94,
+      95,
+      99,
+      101,
+      "pos",
+      "11u",
+      "lens",
+      "very strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0432",
+    "utt_id": 5,
+    "quad": [
+      72,
+      74,
+      78,
+      80,
+      81,
+      83,
+      "neg",
+      "Mi 8",
+      "battery life",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 0,
+    "quad": [
+      2,
+      3,
+      8,
+      9,
+      7,
+      8,
+      "pos",
+      "12Pro",
+      "camera",
+      "stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 0,
+    "quad": [
+      2,
+      3,
+      10,
+      11,
+      7,
+      8,
+      "pos",
+      "12Pro",
+      "speakers",
+      "stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 2,
+    "quad": [
+      113,
+      114,
+      75,
+      76,
+      77,
+      78,
+      "neg",
+      "Xiaomi",
+      "bottom",
+      "small"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 2,
+    "quad": [
+      85,
+      86,
+      80,
+      81,
+      82,
+      84,
+      "pos",
+      "iQOO",
+      "speakers",
+      "much stronger"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 2,
+    "quad": [
+      113,
+      114,
+      80,
+      81,
+      82,
+      84,
+      "pos",
+      "Xiaomi",
+      "speakers",
+      "much stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 4,
+    "quad": [
+      165,
+      166,
+      172,
+      173,
+      169,
+      172,
+      "pos",
+      "9pro",
+      "system",
+      "good-looking"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 4,
+    "quad": [
+      165,
+      166,
+      177,
+      179,
+      176,
+      177,
+      "pos",
+      "9pro",
+      "ultrasonic fingerprint",
+      "convenient"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 4,
+    "quad": [
+      199,
+      200,
+      202,
+      203,
+      204,
+      206,
+      "neg",
+      "Xiaomi",
+      "miui",
+      "many bugs"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 5,
+    "quad": [
+      261,
+      262,
+      251,
+      252,
+      248,
+      251,
+      "pos",
+      "MIUI",
+      "system",
+      "good-looking"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0442",
+    "utt_id": 5,
+    "quad": [
+      261,
+      262,
+      259,
+      260,
+      266,
+      267,
+      "pos",
+      "MIUI",
+      "icons",
+      "better"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 1,
+    "quad": [
+      0,
+      2,
+      11,
+      12,
+      10,
+      11,
+      "neg",
+      "Redmi N11P",
+      "processor",
+      "poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 4,
+    "quad": [
+      0,
+      2,
+      93,
+      94,
+      92,
+      93,
+      "neg",
+      "Redmi N11P",
+      "camera",
+      "bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 4,
+    "quad": [
+      0,
+      2,
+      96,
+      97,
+      95,
+      96,
+      "neg",
+      "Redmi N11P",
+      "screen",
+      "bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 4,
+    "quad": [
+      0,
+      2,
+      90,
+      91,
+      89,
+      90,
+      "neg",
+      "Redmi N11P",
+      "body",
+      "plastic"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 4,
+    "quad": [
+      0,
+      2,
+      105,
+      106,
+      104,
+      105,
+      "neg",
+      "Redmi N11P",
+      "motor",
+      "bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 4,
+    "quad": [
+      0,
+      2,
+      108,
+      109,
+      107,
+      108,
+      "neg",
+      "Redmi N11P",
+      "processor",
+      "bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 5,
+    "quad": [
+      141,
+      142,
+      144,
+      147,
+      148,
+      149,
+      "pos",
+      "x30",
+      "other peripheral parameters",
+      "stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0452",
+    "utt_id": 5,
+    "quad": [
+      141,
+      142,
+      167,
+      168,
+      170,
+      171,
+      "pos",
+      "x30",
+      "performance",
+      "higher"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0462",
+    "utt_id": 2,
+    "quad": [
+      68,
+      69,
+      74,
+      75,
+      76,
+      78,
+      "neg",
+      "mate20pro",
+      "battery",
+      "basically dead"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0472",
+    "utt_id": 0,
+    "quad": [
+      4,
+      5,
+      11,
+      12,
+      14,
+      15,
+      "pos",
+      "iPhone",
+      "signal",
+      "ok"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0472",
+    "utt_id": 2,
+    "quad": [
+      4,
+      5,
+      71,
+      72,
+      67,
+      75,
+      "neg",
+      "iPhone",
+      "signal",
+      "don't think the signal...how bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0472",
+    "utt_id": 9,
+    "quad": [
+      262,
+      263,
+      265,
+      266,
+      267,
+      270,
+      "neg",
+      "12",
+      "signal",
+      "almost cut off"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 2,
+    "quad": [
+      8,
+      10,
+      53,
+      55,
+      67,
+      69,
+      "pos",
+      "Xiaomi 12",
+      "battery life",
+      "pretty good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 2,
+    "quad": [
+      73,
+      74,
+      53,
+      55,
+      70,
+      72,
+      "neg",
+      "11U",
+      "battery life",
+      "Slightly better"
+    ],
+    "votes": {
+      "TA": null,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": null,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 2,
+    "quad": [
+      75,
+      76,
+      53,
+      55,
+      70,
+      72,
+      "neg",
+      "MIX4",
+      "battery life",
+      "Slightly better"
+    ],
+    "votes": {
+      "TA": null,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": null,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 4,
+    "quad": [
+      8,
+      10,
+      86,
+      88,
+      83,
+      84,
+      "other",
+      "Xiaomi 12",
+      "game performance",
+      "How"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 4,
+    "quad": [
+      8,
+      10,
+      90,
+      92,
+      83,
+      84,
+      "other",
+      "Xiaomi 12",
+      "camera effect",
+      "How"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 5,
+    "quad": [
+      8,
+      10,
+      103,
+      105,
+      106,
+      110,
+      "neg",
+      "Xiaomi 12",
+      "camera gameplay",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 5,
+    "quad": [
+      111,
+      112,
+      103,
+      105,
+      106,
+      110,
+      "pos",
+      "MIX4",
+      "camera gameplay",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 5,
+    "quad": [
+      8,
+      10,
+      119,
+      120,
+      118,
+      119,
+      "neg",
+      "Xiaomi 12",
+      "telephoto",
+      "no"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0492",
+    "utt_id": 0,
+    "quad": [
+      11,
+      12,
+      9,
+      10,
+      13,
+      15,
+      "pos",
+      "Z5",
+      "games",
+      "relatively strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0492",
+    "utt_id": 0,
+    "quad": [
+      17,
+      18,
+      22,
+      23,
+      19,
+      21,
+      "pos",
+      "11",
+      "photography",
+      "relatively strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0492",
+    "utt_id": 1,
+    "quad": [
+      45,
+      49,
+      52,
+      54,
+      54,
+      55,
+      "pos",
+      "GT Master Explorer Edition",
+      "took pictures",
+      "well"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0492",
+    "utt_id": 1,
+    "quad": [
+      51,
+      52,
+      52,
+      54,
+      54,
+      55,
+      "pos",
+      "neo5",
+      "took pictures",
+      "well"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0492",
+    "utt_id": 5,
+    "quad": [
+      118,
+      122,
+      124,
+      126,
+      123,
+      124,
+      "neg",
+      "low-end chips",
+      "photography algorithms",
+      "poor"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0502",
+    "utt_id": 1,
+    "quad": [
+      32,
+      33,
+      43,
+      44,
+      45,
+      46,
+      "pos",
+      "k30s",
+      "heat",
+      "alright"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0502",
+    "utt_id": 3,
+    "quad": [
+      182,
+      183,
+      184,
+      185,
+      187,
+      188,
+      "neg",
+      "Xiaomi",
+      "reputation",
+      "bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0502",
+    "utt_id": 3,
+    "quad": [
+      198,
+      199,
+      196,
+      197,
+      200,
+      202,
+      "pos",
+      "K30S",
+      "reputation",
+      "pretty good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0502",
+    "utt_id": 5,
+    "quad": [
+      230,
+      231,
+      231,
+      232,
+      234,
+      235,
+      "neg",
+      "K30P",
+      "motherboard",
+      "burned"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0512",
+    "utt_id": 2,
+    "quad": [
+      69,
+      70,
+      71,
+      73,
+      77,
+      78,
+      "pos",
+      "13",
+      "high brush",
+      "brighter"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0512",
+    "utt_id": 2,
+    "quad": [
+      69,
+      70,
+      75,
+      76,
+      80,
+      81,
+      "pos",
+      "13",
+      "screen",
+      "delicate"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0522",
+    "utt_id": 0,
+    "quad": [
+      8,
+      9,
+      17,
+      18,
+      20,
+      23,
+      "neg",
+      "11u",
+      "camera",
+      "stuck like ppt"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0522",
+    "utt_id": 4,
+    "quad": [
+      114,
+      115,
+      117,
+      119,
+      121,
+      122,
+      "neg",
+      "11P",
+      "shooting video",
+      "stuck"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0522",
+    "utt_id": 4,
+    "quad": [
+      114,
+      115,
+      125,
+      126,
+      127,
+      128,
+      "neg",
+      "11P",
+      "fever",
+      "severe"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0532",
+    "utt_id": 2,
+    "quad": [
+      24,
+      25,
+      52,
+      53,
+      54,
+      56,
+      "pos",
+      "xplay6",
+      "camera",
+      "slightly better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0532",
+    "utt_id": 7,
+    "quad": [
+      1,
+      2,
+      166,
+      168,
+      169,
+      171,
+      "pos",
+      "Xiaomi",
+      "Taking photos",
+      "slightly better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0542",
+    "utt_id": 1,
+    "quad": [
+      43,
+      45,
+      60,
+      61,
+      55,
+      59,
+      "pos",
+      "Honor 10",
+      "battery",
+      "haven't even changed"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0542",
+    "utt_id": 1,
+    "quad": [
+      43,
+      45,
+      64,
+      68,
+      69,
+      71,
+      "pos",
+      "Honor 10",
+      "glory of the king",
+      "not stuck"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0552",
+    "utt_id": 5,
+    "quad": [
+      106,
+      107,
+      115,
+      116,
+      117,
+      119,
+      "neg",
+      "12",
+      "screen",
+      "not sensitive"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0562",
+    "utt_id": 3,
+    "quad": [
+      87,
+      88,
+      90,
+      91,
+      89,
+      90,
+      "neg",
+      "Xiaomi",
+      "bugs",
+      "many"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0562",
+    "utt_id": 3,
+    "quad": [
+      99,
+      100,
+      100,
+      101,
+      102,
+      103,
+      "pos",
+      "ov",
+      "system",
+      "stable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0562",
+    "utt_id": 6,
+    "quad": [
+      199,
+      200,
+      200,
+      201,
+      202,
+      204,
+      "pos",
+      "x70p",
+      "camera",
+      "very good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0562",
+    "utt_id": 8,
+    "quad": [
+      224,
+      225,
+      227,
+      229,
+      225,
+      227,
+      "pos",
+      "ov",
+      "cost performance",
+      "focus on"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0572",
+    "utt_id": 0,
+    "quad": [
+      2,
+      3,
+      7,
+      9,
+      4,
+      6,
+      "pos",
+      "Samsung",
+      "taking pictures",
+      "not bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0572",
+    "utt_id": 0,
+    "quad": [
+      2,
+      3,
+      16,
+      18,
+      13,
+      15,
+      "pos",
+      "Samsung",
+      "daily life",
+      "not stuck"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0582",
+    "utt_id": 3,
+    "quad": [
+      117,
+      118,
+      114,
+      115,
+      119,
+      121,
+      "neg",
+      "10pro",
+      "image",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0582",
+    "utt_id": 5,
+    "quad": [
+      155,
+      156,
+      164,
+      165,
+      168,
+      169,
+      "neg",
+      "Xiaomi",
+      "workmanship",
+      "poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0582",
+    "utt_id": 5,
+    "quad": [
+      155,
+      156,
+      166,
+      167,
+      168,
+      169,
+      "neg",
+      "Xiaomi",
+      "texture",
+      "poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0582",
+    "utt_id": 5,
+    "quad": [
+      155,
+      156,
+      171,
+      174,
+      177,
+      178,
+      "pos",
+      "Xiaomi",
+      "quality of workmanship",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0592",
+    "utt_id": 1,
+    "quad": [
+      15,
+      16,
+      23,
+      26,
+      27,
+      29,
+      "neg",
+      "s20u",
+      "main camera focus",
+      "too bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0592",
+    "utt_id": 1,
+    "quad": [
+      15,
+      16,
+      16,
+      18,
+      19,
+      20,
+      "pos",
+      "s20u",
+      "everything else",
+      "ok"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0592",
+    "utt_id": 4,
+    "quad": [
+      80,
+      82,
+      87,
+      89,
+      91,
+      92,
+      "neg",
+      "S series",
+      "charging experience",
+      "bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0612",
+    "utt_id": 0,
+    "quad": [
+      5,
+      6,
+      3,
+      4,
+      10,
+      12,
+      "pos",
+      "30pro",
+      "design",
+      "very good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0612",
+    "utt_id": 0,
+    "quad": [
+      7,
+      8,
+      3,
+      4,
+      10,
+      12,
+      "pos",
+      "40pro",
+      "design",
+      "very good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0612",
+    "utt_id": 4,
+    "quad": [
+      57,
+      58,
+      53,
+      55,
+      59,
+      60,
+      "pos",
+      "p40",
+      "back cover",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0612",
+    "utt_id": 7,
+    "quad": [
+      151,
+      152,
+      153,
+      154,
+      155,
+      160,
+      "neg",
+      "P40",
+      "pill",
+      "a bit difficult to describe"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0612",
+    "utt_id": 7,
+    "quad": [
+      151,
+      152,
+      166,
+      167,
+      169,
+      170,
+      "pos",
+      "P40",
+      "back",
+      "amazing"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0612",
+    "utt_id": 8,
+    "quad": [
+      5,
+      6,
+      185,
+      186,
+      187,
+      189,
+      "neg",
+      "30pro",
+      "pill",
+      "very big"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0612",
+    "utt_id": 8,
+    "quad": [
+      5,
+      6,
+      206,
+      207,
+      208,
+      209,
+      "pos",
+      "30pro",
+      "felt",
+      "cool"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0622",
+    "utt_id": 0,
+    "quad": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      "neg",
+      "13Pro",
+      "battery life",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0622",
+    "utt_id": 2,
+    "quad": [
+      50,
+      51,
+      51,
+      53,
+      54,
+      56,
+      "neg",
+      "13Pro",
+      "battery life",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0632",
+    "utt_id": 0,
+    "quad": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      8,
+      "pos",
+      "OPPO",
+      "folding screen",
+      "favorite"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0632",
+    "utt_id": 4,
+    "quad": [
+      69,
+      70,
+      76,
+      77,
+      80,
+      83,
+      "other",
+      "Huawei",
+      "camera",
+      "same level as"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0632",
+    "utt_id": 4,
+    "quad": [
+      84,
+      85,
+      76,
+      77,
+      80,
+      83,
+      "pos",
+      "Mate40Pro+",
+      "camera",
+      "same level as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0632",
+    "utt_id": 4,
+    "quad": [
+      69,
+      70,
+      89,
+      90,
+      88,
+      89,
+      "pos",
+      "Huawei",
+      "screen",
+      "larger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0632",
+    "utt_id": 4,
+    "quad": [
+      69,
+      70,
+      98,
+      100,
+      92,
+      93,
+      "pos",
+      "Huawei",
+      "back cover",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0632",
+    "utt_id": 4,
+    "quad": [
+      127,
+      128,
+      122,
+      126,
+      130,
+      132,
+      "pos",
+      "OPPO",
+      "price/performance ratio",
+      "much higher"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0632",
+    "utt_id": 4,
+    "quad": [
+      140,
+      141,
+      136,
+      137,
+      135,
+      136,
+      "pos",
+      "Huawei",
+      "experience",
+      "top"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0652",
+    "utt_id": 2,
+    "quad": [
+      43,
+      46,
+      41,
+      42,
+      47,
+      49,
+      "neg",
+      "BOE Zhou Dongyu",
+      "screen",
+      "too bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0652",
+    "utt_id": 3,
+    "quad": [
+      33,
+      34,
+      99,
+      100,
+      101,
+      103,
+      "neg",
+      "mate40",
+      "screen",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0652",
+    "utt_id": 4,
+    "quad": [
+      1,
+      2,
+      103,
+      106,
+      106,
+      108,
+      "neg",
+      "magic6.0",
+      "sync across devices",
+      "probably not"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0662",
+    "utt_id": 1,
+    "quad": [
+      58,
+      59,
+      67,
+      68,
+      69,
+      71,
+      "neg",
+      "mix3",
+      "battery",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0662",
+    "utt_id": 3,
+    "quad": [
+      121,
+      122,
+      131,
+      133,
+      126,
+      129,
+      "neg",
+      "mix4",
+      "taking photos",
+      "a little dissatisfied"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0662",
+    "utt_id": 6,
+    "quad": [
+      171,
+      172,
+      192,
+      193,
+      194,
+      196,
+      "pos",
+      "Apple",
+      "system",
+      "not stuck"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0672",
+    "utt_id": 4,
+    "quad": [
+      98,
+      99,
+      99,
+      100,
+      100,
+      102,
+      "neg",
+      "neo5",
+      "screen",
+      "blind eyes"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0672",
+    "utt_id": 4,
+    "quad": [
+      104,
+      105,
+      105,
+      107,
+      107,
+      108,
+      "neg",
+      "findX2",
+      "battery life",
+      "suck"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0672",
+    "utt_id": 8,
+    "quad": [
+      220,
+      222,
+      224,
+      226,
+      223,
+      224,
+      "pos",
+      "Honor 60pro",
+      "battery life",
+      "strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0672",
+    "utt_id": 8,
+    "quad": [
+      220,
+      222,
+      227,
+      228,
+      223,
+      224,
+      "pos",
+      "Honor 60pro",
+      "photography",
+      "strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0682",
+    "utt_id": 0,
+    "quad": [
+      3,
+      4,
+      5,
+      7,
+      11,
+      12,
+      "neg",
+      "Pro",
+      "battery life",
+      "bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0682",
+    "utt_id": 0,
+    "quad": [
+      3,
+      4,
+      14,
+      15,
+      16,
+      19,
+      "neg",
+      "Pro",
+      "back",
+      "not very coordinated"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0682",
+    "utt_id": 4,
+    "quad": [
+      73,
+      74,
+      69,
+      71,
+      75,
+      76,
+      "pos",
+      "pro",
+      "battery life",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0682",
+    "utt_id": 4,
+    "quad": [
+      80,
+      81,
+      69,
+      71,
+      75,
+      76,
+      "neg",
+      "13",
+      "battery life",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 0,
+    "quad": [
+      7,
+      8,
+      2,
+      4,
+      1,
+      2,
+      "neg",
+      "Huawei",
+      "video phone",
+      "best"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 2,
+    "quad": [
+      37,
+      38,
+      33,
+      34,
+      40,
+      41,
+      "pos",
+      "11u",
+      "video",
+      "strongest"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 2,
+    "quad": [
+      37,
+      38,
+      35,
+      36,
+      40,
+      41,
+      "pos",
+      "11u",
+      "photo",
+      "strongest"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 3,
+    "quad": [
+      49,
+      50,
+      43,
+      44,
+      47,
+      48,
+      "pos",
+      "Apple",
+      "Video",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 3,
+    "quad": [
+      37,
+      38,
+      43,
+      44,
+      47,
+      48,
+      "neg",
+      "11u",
+      "Video",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 4,
+    "quad": [
+      57,
+      58,
+      54,
+      56,
+      59,
+      63,
+      "neg",
+      "Huawei",
+      "camera modules",
+      "changed and changed again"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 5,
+    "quad": [
+      76,
+      77,
+      82,
+      83,
+      80,
+      81,
+      "pos",
+      "Huawei",
+      "images",
+      "king"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 6,
+    "quad": [
+      98,
+      99,
+      94,
+      95,
+      96,
+      98,
+      "pos",
+      "Apple",
+      "Video",
+      "always been"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 8,
+    "quad": [
+      141,
+      142,
+      139,
+      141,
+      143,
+      144,
+      "pos",
+      "X70Pro+",
+      "night scene",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 8,
+    "quad": [
+      148,
+      149,
+      146,
+      147,
+      150,
+      151,
+      "pos",
+      "X70Pro+",
+      "color",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 8,
+    "quad": [
+      157,
+      158,
+      153,
+      157,
+      160,
+      161,
+      "pos",
+      "X70Pro+",
+      "video anti-shake",
+      "stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0692",
+    "utt_id": 9,
+    "quad": [
+      186,
+      187,
+      187,
+      188,
+      189,
+      192,
+      "neg",
+      "Vivo",
+      "telephoto",
+      "not very good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 0,
+    "quad": [
+      28,
+      29,
+      30,
+      32,
+      34,
+      36,
+      "neg",
+      "Huawei",
+      "color algorith",
+      "not pleasing"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 0,
+    "quad": [
+      75,
+      77,
+      77,
+      79,
+      68,
+      70,
+      "pos",
+      "x series",
+      "AI algorithm",
+      "most pleasing"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 1,
+    "quad": [
+      99,
+      100,
+      100,
+      102,
+      103,
+      105,
+      "neg",
+      "m40p+",
+      "photo experience",
+      "too bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 1,
+    "quad": [
+      99,
+      100,
+      112,
+      113,
+      114,
+      116,
+      "pos",
+      "m40p+",
+      "periscope",
+      "too strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 2,
+    "quad": [
+      6,
+      7,
+      117,
+      118,
+      120,
+      121,
+      "pos",
+      "mate40pro+",
+      "camera",
+      "fine"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 2,
+    "quad": [
+      6,
+      7,
+      117,
+      118,
+      122,
+      123,
+      "pos",
+      "mate40pro+",
+      "camera",
+      "stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 2,
+    "quad": [
+      6,
+      7,
+      181,
+      187,
+      200,
+      201,
+      "pos",
+      "mate40pro+",
+      "ultra-wide-angle lens",
+      "better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 2,
+    "quad": [
+      224,
+      226,
+      181,
+      187,
+      200,
+      201,
+      "neg",
+      "Porsche version",
+      "ultra-wide-angle lens",
+      "better"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 3,
+    "quad": [
+      6,
+      7,
+      230,
+      231,
+      233,
+      234,
+      "neg",
+      "mate40pro+",
+      "experience",
+      "bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 3,
+    "quad": [
+      6,
+      7,
+      235,
+      237,
+      238,
+      239,
+      "neg",
+      "mate40pro+",
+      "taking photos",
+      "slow"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 3,
+    "quad": [
+      6,
+      7,
+      241,
+      243,
+      244,
+      246,
+      "neg",
+      "mate40pro+",
+      "filming speed",
+      "super slow"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 3,
+    "quad": [
+      6,
+      7,
+      248,
+      249,
+      251,
+      252,
+      "neg",
+      "mate40pro+",
+      "focusing",
+      "average"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 3,
+    "quad": [
+      6,
+      7,
+      255,
+      257,
+      258,
+      261,
+      "neg",
+      "mate40pro+",
+      "AI recognition",
+      "very mentally retarded"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 4,
+    "quad": [
+      296,
+      297,
+      297,
+      298,
+      292,
+      301,
+      "other",
+      "Huawei",
+      "image",
+      "didn't think the Huawei image was very prominent"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 4,
+    "quad": [
+      262,
+      263,
+      264,
+      266,
+      267,
+      268,
+      "pos",
+      "Huawei",
+      "image layout",
+      "early"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 5,
+    "quad": [
+      339,
+      340,
+      371,
+      372,
+      367,
+      368,
+      "neg",
+      "x60pro+",
+      "system",
+      "bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0702",
+    "utt_id": 5,
+    "quad": [
+      339,
+      340,
+      365,
+      366,
+      367,
+      368,
+      "neg",
+      "x60pro+",
+      "experiences",
+      "bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 1,
+    "quad": [
+      80,
+      81,
+      112,
+      113,
+      108,
+      110,
+      "neg",
+      "Apple",
+      "photos",
+      "not enough"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 2,
+    "quad": [
+      146,
+      147,
+      155,
+      156,
+      157,
+      159,
+      "pos",
+      "Apple",
+      "interface",
+      "not complicated"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 2,
+    "quad": [
+      146,
+      147,
+      148,
+      149,
+      151,
+      152,
+      "pos",
+      "Apple",
+      "freezing",
+      "lower"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 3,
+    "quad": [
+      194,
+      195,
+      212,
+      214,
+      215,
+      216,
+      "pos",
+      "Apple",
+      "data migration",
+      "convenient"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 3,
+    "quad": [
+      222,
+      223,
+      220,
+      221,
+      225,
+      227,
+      "neg",
+      "Huawei",
+      "price",
+      "not cheap"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 4,
+    "quad": [
+      234,
+      235,
+      244,
+      246,
+      253,
+      258,
+      "neg",
+      "OPPO",
+      "play games",
+      "not as smooth as before"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 4,
+    "quad": [
+      234,
+      235,
+      266,
+      267,
+      268,
+      272,
+      "neg",
+      "OPPO",
+      "camera",
+      "getting worse and worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 5,
+    "quad": [
+      291,
+      292,
+      293,
+      298,
+      289,
+      291,
+      "pos",
+      "Apple",
+      "real front-facing camera",
+      "do like"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 6,
+    "quad": [
+      300,
+      302,
+      348,
+      349,
+      349,
+      350,
+      "pos",
+      "Huawei mate30",
+      "charging",
+      "fast"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0712",
+    "utt_id": 6,
+    "quad": [
+      300,
+      302,
+      351,
+      353,
+      354,
+      356,
+      "pos",
+      "Huawei mate30",
+      "battery life",
+      "very long"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0722",
+    "utt_id": 2,
+    "quad": [
+      73,
+      74,
+      91,
+      92,
+      88,
+      90,
+      "pos",
+      "Huawei",
+      "system",
+      "stability of"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0722",
+    "utt_id": 2,
+    "quad": [
+      75,
+      76,
+      91,
+      92,
+      88,
+      90,
+      "pos",
+      "Samsung",
+      "system",
+      "stability of"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0722",
+    "utt_id": 5,
+    "quad": [
+      151,
+      152,
+      177,
+      180,
+      172,
+      176,
+      "neg",
+      "iOS",
+      "small window mode",
+      "does not even have"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0732",
+    "utt_id": 2,
+    "quad": [
+      85,
+      86,
+      86,
+      88,
+      89,
+      91,
+      "pos",
+      "11ultra",
+      "taking pictures",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0732",
+    "utt_id": 2,
+    "quad": [
+      93,
+      94,
+      86,
+      88,
+      89,
+      91,
+      "neg",
+      "11",
+      "taking pictures",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0742",
+    "utt_id": 3,
+    "quad": [
+      134,
+      135,
+      137,
+      139,
+      140,
+      142,
+      "pos",
+      "mate20Pro",
+      "curved surface",
+      "quite comfortable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0742",
+    "utt_id": 3,
+    "quad": [
+      181,
+      182,
+      188,
+      189,
+      191,
+      192,
+      "neg",
+      "mate40Pro",
+      "screen",
+      "unbearable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0752",
+    "utt_id": 0,
+    "quad": [
+      19,
+      20,
+      28,
+      30,
+      31,
+      32,
+      "neg",
+      "11pro",
+      "charging power",
+      "cut"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0752",
+    "utt_id": 0,
+    "quad": [
+      19,
+      20,
+      34,
+      35,
+      36,
+      37,
+      "neg",
+      "11pro",
+      "performance",
+      "cut"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0752",
+    "utt_id": 0,
+    "quad": [
+      19,
+      20,
+      40,
+      41,
+      42,
+      43,
+      "neg",
+      "11pro",
+      "photo",
+      "cut"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0752",
+    "utt_id": 0,
+    "quad": [
+      21,
+      22,
+      28,
+      30,
+      31,
+      32,
+      "neg",
+      "Ultra",
+      "charging power",
+      "cut"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0752",
+    "utt_id": 0,
+    "quad": [
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      "neg",
+      "Ultra",
+      "performance",
+      "cut"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0752",
+    "utt_id": 0,
+    "quad": [
+      21,
+      22,
+      40,
+      41,
+      42,
+      43,
+      "neg",
+      "Ultra",
+      "photo",
+      "cut"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0762",
+    "utt_id": 0,
+    "quad": [
+      3,
+      4,
+      4,
+      5,
+      0,
+      2,
+      "neg",
+      "iqoo",
+      "system",
+      "Various problems"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0762",
+    "utt_id": 1,
+    "quad": [
+      3,
+      4,
+      18,
+      19,
+      14,
+      24,
+      "other",
+      "iqoo",
+      "system",
+      "don't think the system is not easy to use"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": null,
+      "AO": null
+    },
+    "support": null,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0762",
+    "utt_id": 1,
+    "quad": [
+      29,
+      30,
+      31,
+      32,
+      41,
+      43,
+      "neg",
+      "Xiaomi",
+      "system",
+      "not good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": null,
+      "AO": null
+    },
+    "support": null,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0762",
+    "utt_id": 2,
+    "quad": [
+      3,
+      4,
+      90,
+      91,
+      91,
+      93,
+      "neg",
+      "iqoo",
+      "battery",
+      "drains fast"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0762",
+    "utt_id": 4,
+    "quad": [
+      152,
+      153,
+      163,
+      164,
+      165,
+      168,
+      "pos",
+      "iQOO",
+      "signal",
+      "always be full"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 0,
+    "quad": [
+      12,
+      13,
+      3,
+      4,
+      6,
+      7,
+      "pos",
+      "Huawei",
+      "video",
+      "stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 1,
+    "quad": [
+      22,
+      23,
+      24,
+      26,
+      29,
+      30,
+      "neg",
+      "Huawei",
+      "shoot fireworks",
+      "fire"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 3,
+    "quad": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      "pos",
+      "Huawei",
+      "photos",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 3,
+    "quad": [
+      55,
+      56,
+      63,
+      64,
+      64,
+      68,
+      "neg",
+      "Huawei",
+      "video",
+      "needs to be improved"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 4,
+    "quad": [
+      69,
+      70,
+      71,
+      72,
+      79,
+      81,
+      "neg",
+      "Huawei",
+      "shooting",
+      "last one"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 4,
+    "quad": [
+      69,
+      70,
+      73,
+      75,
+      79,
+      81,
+      "neg",
+      "Huawei",
+      "video recording",
+      "last one"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 5,
+    "quad": [
+      97,
+      99,
+      105,
+      107,
+      102,
+      104,
+      "pos",
+      "Huawei nova8pro",
+      "take pictures",
+      "very good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 6,
+    "quad": [
+      128,
+      129,
+      132,
+      133,
+      131,
+      132,
+      "pos",
+      "Huawei",
+      "pictures",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 6,
+    "quad": [
+      128,
+      129,
+      136,
+      138,
+      139,
+      141,
+      "neg",
+      "Huawei",
+      "shooting experience",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 6,
+    "quad": [
+      128,
+      129,
+      143,
+      148,
+      149,
+      150,
+      "neg",
+      "Huawei",
+      "resolution of the viewfinder frame",
+      "low"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 6,
+    "quad": [
+      128,
+      129,
+      152,
+      154,
+      149,
+      150,
+      "neg",
+      "Huawei",
+      "frame rate",
+      "low"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 6,
+    "quad": [
+      112,
+      113,
+      158,
+      159,
+      161,
+      163,
+      "neg",
+      "Huawei",
+      "experience",
+      "much worse"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 7,
+    "quad": [
+      166,
+      167,
+      167,
+      168,
+      170,
+      172,
+      "neg",
+      "Huawei",
+      "video",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0782",
+    "utt_id": 8,
+    "quad": [
+      187,
+      188,
+      188,
+      189,
+      190,
+      193,
+      "neg",
+      "Huawei",
+      "video",
+      "at the bottom"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0792",
+    "utt_id": 0,
+    "quad": [
+      3,
+      5,
+      10,
+      12,
+      9,
+      10,
+      "pos",
+      "iQOO Z5",
+      "LCD screen",
+      "best"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0792",
+    "utt_id": 0,
+    "quad": [
+      3,
+      5,
+      19,
+      21,
+      22,
+      23,
+      "other",
+      "iQOO Z5",
+      "other aspects",
+      "average"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0792",
+    "utt_id": 1,
+    "quad": [
+      33,
+      34,
+      30,
+      31,
+      35,
+      36,
+      "neg",
+      "Z5",
+      "screen",
+      "dazzling"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0792",
+    "utt_id": 1,
+    "quad": [
+      33,
+      34,
+      47,
+      48,
+      49,
+      50,
+      "neg",
+      "Z5",
+      "brightness",
+      "low"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0792",
+    "utt_id": 5,
+    "quad": [
+      216,
+      218,
+      250,
+      251,
+      252,
+      255,
+      "neg",
+      "iqoo z5",
+      "price",
+      "a little expensive"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0802",
+    "utt_id": 0,
+    "quad": [
+      60,
+      61,
+      61,
+      62,
+      63,
+      65,
+      "neg",
+      "MIUI",
+      "bugs",
+      "completely exaggerated"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0802",
+    "utt_id": 0,
+    "quad": [
+      60,
+      61,
+      61,
+      62,
+      66,
+      69,
+      "neg",
+      "MIUI",
+      "bugs",
+      "not that serious"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0802",
+    "utt_id": 2,
+    "quad": [
+      60,
+      61,
+      126,
+      127,
+      130,
+      132,
+      "other",
+      "MIUI",
+      "bugs",
+      "a lot"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0802",
+    "utt_id": 5,
+    "quad": [
+      266,
+      267,
+      267,
+      268,
+      265,
+      266,
+      "neg",
+      "MIUI",
+      "bugs",
+      "many"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0812",
+    "utt_id": 1,
+    "quad": [
+      52,
+      56,
+      62,
+      63,
+      64,
+      65,
+      "other",
+      "mi12 8+256",
+      "performance",
+      "ok"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0812",
+    "utt_id": 1,
+    "quad": [
+      52,
+      56,
+      68,
+      69,
+      70,
+      71,
+      "other",
+      "mi12 8+256",
+      "photo",
+      "ok"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0822",
+    "utt_id": 0,
+    "quad": [
+      9,
+      11,
+      30,
+      31,
+      32,
+      33,
+      "neg",
+      "note 10",
+      "camera",
+      "bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0822",
+    "utt_id": 0,
+    "quad": [
+      9,
+      11,
+      34,
+      36,
+      40,
+      42,
+      "neg",
+      "note 10",
+      "update system",
+      "last batch"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0822",
+    "utt_id": 4,
+    "quad": [
+      9,
+      11,
+      86,
+      88,
+      89,
+      90,
+      "pos",
+      "note 10",
+      "sound quality",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0822",
+    "utt_id": 5,
+    "quad": [
+      9,
+      11,
+      106,
+      108,
+      110,
+      111,
+      "pos",
+      "note 10",
+      "sound quality",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0822",
+    "utt_id": 5,
+    "quad": [
+      9,
+      11,
+      106,
+      108,
+      116,
+      117,
+      "pos",
+      "note 10",
+      "sound quality",
+      "big"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0832",
+    "utt_id": 1,
+    "quad": [
+      4,
+      5,
+      57,
+      58,
+      58,
+      60,
+      "pos",
+      "oneplus",
+      "signal",
+      "quite well"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0832",
+    "utt_id": 3,
+    "quad": [
+      126,
+      127,
+      139,
+      140,
+      142,
+      146,
+      "neg",
+      "9p",
+      "system",
+      "a lot of heat"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0832",
+    "utt_id": 3,
+    "quad": [
+      126,
+      127,
+      148,
+      150,
+      147,
+      148,
+      "neg",
+      "9p",
+      "battery life",
+      "poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0832",
+    "utt_id": 5,
+    "quad": [
+      4,
+      5,
+      290,
+      291,
+      312,
+      314,
+      "neg",
+      "oneplus",
+      "camera",
+      "very dissatisfied"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0832",
+    "utt_id": 5,
+    "quad": [
+      4,
+      5,
+      338,
+      339,
+      340,
+      343,
+      "neg",
+      "oneplus",
+      "color",
+      "a little orange"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0832",
+    "utt_id": 5,
+    "quad": [
+      4,
+      5,
+      356,
+      357,
+      358,
+      360,
+      "pos",
+      "oneplus",
+      "HDR",
+      "very powerful"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0832",
+    "utt_id": 5,
+    "quad": [
+      4,
+      5,
+      382,
+      384,
+      386,
+      389,
+      "neg",
+      "oneplus",
+      "contrast ratio",
+      "a little high"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0842",
+    "utt_id": 1,
+    "quad": [
+      80,
+      82,
+      89,
+      90,
+      84,
+      85,
+      "pos",
+      "12 Pro",
+      "feel",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0842",
+    "utt_id": 1,
+    "quad": [
+      80,
+      82,
+      91,
+      92,
+      84,
+      85,
+      "pos",
+      "12 Pro",
+      "charging",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0842",
+    "utt_id": 1,
+    "quad": [
+      80,
+      82,
+      93,
+      94,
+      84,
+      85,
+      "pos",
+      "12 Pro",
+      "screen",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0842",
+    "utt_id": 2,
+    "quad": [
+      195,
+      196,
+      200,
+      201,
+      208,
+      217,
+      "other",
+      "13pro",
+      "fluency",
+      "don't think there is anything awkward to use"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0852",
+    "utt_id": 3,
+    "quad": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      "neg",
+      "Huawei",
+      "screen",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0852",
+    "utt_id": 3,
+    "quad": [
+      52,
+      53,
+      63,
+      64,
+      61,
+      63,
+      "pos",
+      "iPhone",
+      "color",
+      "most comfortable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0852",
+    "utt_id": 3,
+    "quad": [
+      65,
+      66,
+      63,
+      64,
+      61,
+      63,
+      "pos",
+      "Samsung",
+      "color",
+      "most comfortable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0852",
+    "utt_id": 4,
+    "quad": [
+      77,
+      78,
+      72,
+      73,
+      74,
+      76,
+      "neg",
+      "11",
+      "Video",
+      "not considered"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0852",
+    "utt_id": 6,
+    "quad": [
+      117,
+      118,
+      124,
+      125,
+      123,
+      124,
+      "neg",
+      "Huawei",
+      "screens",
+      "mixed"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0862",
+    "utt_id": 0,
+    "quad": [
+      1,
+      2,
+      9,
+      11,
+      12,
+      14,
+      "neg",
+      "mate40p",
+      "battery life",
+      "too bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0862",
+    "utt_id": 4,
+    "quad": [
+      90,
+      91,
+      101,
+      103,
+      104,
+      105,
+      "pos",
+      "mate30pro",
+      "battery life",
+      "ok"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0862",
+    "utt_id": 5,
+    "quad": [
+      134,
+      136,
+      141,
+      143,
+      138,
+      140,
+      "neg",
+      "40 series",
+      "battery life",
+      "not good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0862",
+    "utt_id": 7,
+    "quad": [
+      1,
+      2,
+      205,
+      207,
+      208,
+      212,
+      "neg",
+      "mate40p",
+      "battery life",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 0,
+    "quad": [
+      10,
+      11,
+      13,
+      14,
+      12,
+      13,
+      "pos",
+      "MediaTek",
+      "performance",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 1,
+    "quad": [
+      41,
+      42,
+      39,
+      40,
+      45,
+      47,
+      "pos",
+      "iqoo",
+      "lcd",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 1,
+    "quad": [
+      43,
+      44,
+      39,
+      40,
+      45,
+      47,
+      "pos",
+      "realme",
+      "lcd",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 1,
+    "quad": [
+      48,
+      49,
+      39,
+      40,
+      45,
+      47,
+      "neg",
+      "redmi",
+      "lcd",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 2,
+    "quad": [
+      52,
+      53,
+      50,
+      51,
+      54,
+      56,
+      "other",
+      "n10p",
+      "screen",
+      "not bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 2,
+    "quad": [
+      52,
+      53,
+      50,
+      51,
+      59,
+      61,
+      "pos",
+      "n10p",
+      "screen",
+      "not worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 2,
+    "quad": [
+      62,
+      63,
+      50,
+      51,
+      59,
+      61,
+      "neg",
+      "iqoo",
+      "screen",
+      "not worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 2,
+    "quad": [
+      63,
+      64,
+      50,
+      51,
+      59,
+      61,
+      "neg",
+      "realme",
+      "screen",
+      "not worse"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 3,
+    "quad": [
+      52,
+      53,
+      50,
+      51,
+      73,
+      75,
+      "pos",
+      "n10p",
+      "screen",
+      "obviously better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0872",
+    "utt_id": 3,
+    "quad": [
+      71,
+      72,
+      50,
+      51,
+      73,
+      75,
+      "neg",
+      "n9p",
+      "screen",
+      "obviously better"
+    ],
+    "votes": {
+      "TA": null,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": null,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0882",
+    "utt_id": 0,
+    "quad": [
+      0,
+      1,
+      2,
+      5,
+      1,
+      2,
+      "neg",
+      "12",
+      "high refresh rate",
+      "No"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0882",
+    "utt_id": 0,
+    "quad": [
+      0,
+      1,
+      7,
+      8,
+      6,
+      7,
+      "neg",
+      "12",
+      "battery",
+      "small"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0882",
+    "utt_id": 2,
+    "quad": [
+      49,
+      51,
+      46,
+      47,
+      53,
+      54,
+      "pos",
+      "popular model",
+      "performance",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0892",
+    "utt_id": 0,
+    "quad": [
+      4,
+      6,
+      1,
+      2,
+      7,
+      9,
+      "pos",
+      "k40g",
+      "workmanship",
+      "much better"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0892",
+    "utt_id": 1,
+    "quad": [
+      4,
+      6,
+      11,
+      12,
+      13,
+      15,
+      "neg",
+      "k40g",
+      "experience",
+      "extremely poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0892",
+    "utt_id": 7,
+    "quad": [
+      4,
+      6,
+      123,
+      124,
+      127,
+      128,
+      "other",
+      "k40g",
+      "Texture",
+      "Seriously"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0902",
+    "utt_id": 7,
+    "quad": [
+      274,
+      275,
+      270,
+      272,
+      277,
+      279,
+      "neg",
+      "Mate40Pro",
+      "front camera",
+      "too ugly"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0902",
+    "utt_id": 7,
+    "quad": [
+      274,
+      275,
+      283,
+      284,
+      282,
+      283,
+      "neg",
+      "Mate40Pro",
+      "screen",
+      "garbage"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0902",
+    "utt_id": 7,
+    "quad": [
+      274,
+      275,
+      300,
+      302,
+      295,
+      296,
+      "pos",
+      "Mate40Pro",
+      "dig holes",
+      "acceptable"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0902",
+    "utt_id": 7,
+    "quad": [
+      304,
+      305,
+      300,
+      302,
+      295,
+      296,
+      "pos",
+      "iPhone",
+      "dig holes",
+      "acceptable"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 0,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0912",
+    "utt_id": 3,
+    "quad": [
+      70,
+      71,
+      79,
+      81,
+      72,
+      76,
+      "neg",
+      "x70Pro+",
+      "taking pictures",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0912",
+    "utt_id": 3,
+    "quad": [
+      77,
+      78,
+      79,
+      81,
+      72,
+      76,
+      "pos",
+      "iq8pro",
+      "taking pictures",
+      "not as good as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0922",
+    "utt_id": 5,
+    "quad": [
+      89,
+      90,
+      122,
+      124,
+      118,
+      119,
+      "neg",
+      "Huawei",
+      "main camera",
+      "garbage"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0922",
+    "utt_id": 5,
+    "quad": [
+      126,
+      128,
+      122,
+      124,
+      118,
+      119,
+      "pos",
+      "Mi 11",
+      "main camera",
+      "garbage"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0932",
+    "utt_id": 0,
+    "quad": [
+      22,
+      23,
+      23,
+      24,
+      25,
+      27,
+      "pos",
+      "hammer",
+      "system",
+      "so useful"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0932",
+    "utt_id": 1,
+    "quad": [
+      22,
+      23,
+      32,
+      33,
+      34,
+      38,
+      "neg",
+      "hammer",
+      "battery",
+      "not good any more"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0932",
+    "utt_id": 1,
+    "quad": [
+      22,
+      23,
+      51,
+      54,
+      55,
+      59,
+      "neg",
+      "hammer",
+      "fingerprint unlocking speed",
+      "not as fast as"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0942",
+    "utt_id": 2,
+    "quad": [
+      4,
+      5,
+      17,
+      18,
+      21,
+      22,
+      "pos",
+      "22U",
+      "forehead",
+      "smaller"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0942",
+    "utt_id": 2,
+    "quad": [
+      4,
+      5,
+      19,
+      20,
+      21,
+      22,
+      "pos",
+      "22U",
+      "chin",
+      "smaller"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0942",
+    "utt_id": 2,
+    "quad": [
+      23,
+      24,
+      17,
+      18,
+      21,
+      22,
+      "neg",
+      "note20u",
+      "forehead",
+      "smaller"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0942",
+    "utt_id": 2,
+    "quad": [
+      23,
+      24,
+      19,
+      20,
+      21,
+      22,
+      "neg",
+      "note20u",
+      "chin",
+      "smaller"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0942",
+    "utt_id": 3,
+    "quad": [
+      4,
+      5,
+      25,
+      26,
+      27,
+      31,
+      "neg",
+      "22U",
+      "chin",
+      "not small at all"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0942",
+    "utt_id": 3,
+    "quad": [
+      4,
+      5,
+      34,
+      35,
+      36,
+      37,
+      "neg",
+      "22U",
+      "border",
+      "wider"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0952",
+    "utt_id": 1,
+    "quad": [
+      15,
+      16,
+      23,
+      24,
+      24,
+      25,
+      "pos",
+      "mate10",
+      "feels",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0952",
+    "utt_id": 3,
+    "quad": [
+      15,
+      16,
+      55,
+      56,
+      53,
+      55,
+      "pos",
+      "mate10",
+      "battery",
+      "large 4000mAh"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0962",
+    "utt_id": 1,
+    "quad": [
+      26,
+      28,
+      36,
+      37,
+      38,
+      39,
+      "neg",
+      "realme gtneo2",
+      "workmanship",
+      "poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0962",
+    "utt_id": 1,
+    "quad": [
+      26,
+      28,
+      42,
+      44,
+      44,
+      46,
+      "neg",
+      "realme gtneo2",
+      "touch control",
+      "has problems"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0962",
+    "utt_id": 3,
+    "quad": [
+      26,
+      28,
+      55,
+      56,
+      57,
+      58,
+      "neg",
+      "realme gtneo2",
+      "workmanship",
+      "poor"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0962",
+    "utt_id": 3,
+    "quad": [
+      26,
+      28,
+      67,
+      69,
+      70,
+      72,
+      "neg",
+      "realme gtneo2",
+      "system touch",
+      "has problems"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0962",
+    "utt_id": 3,
+    "quad": [
+      93,
+      94,
+      90,
+      92,
+      95,
+      98,
+      "neg",
+      "gtneo2",
+      "texture level",
+      "at the bottom"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0972",
+    "utt_id": 2,
+    "quad": [
+      81,
+      83,
+      88,
+      92,
+      86,
+      88,
+      "pos",
+      "Meizu 18",
+      "small-screen flagship",
+      "very good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 0
+    },
+    "support": 1,
+    "removed": true,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0972",
+    "utt_id": 2,
+    "quad": [
+      81,
+      83,
+      95,
+      96,
+      96,
+      98,
+      "pos",
+      "Meizu 18",
+      "feels",
+      "very good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0982",
+    "utt_id": 2,
+    "quad": [
+      70,
+      71,
+      94,
+      96,
+      98,
+      99,
+      "neg",
+      "mix4",
+      "taking pictures",
+      "bad"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 2,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0982",
+    "utt_id": 2,
+    "quad": [
+      118,
+      120,
+      120,
+      122,
+      129,
+      133,
+      "neg",
+      "Mi 12",
+      "dissipates heat",
+      "not be too good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0982",
+    "utt_id": 3,
+    "quad": [
+      134,
+      135,
+      140,
+      142,
+      137,
+      139,
+      "pos",
+      "mix4",
+      "taking pictures",
+      "very strong"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0982",
+    "utt_id": 5,
+    "quad": [
+      154,
+      155,
+      151,
+      153,
+      157,
+      158,
+      "neg",
+      "12",
+      "grip feeling",
+      "moved"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0992",
+    "utt_id": 5,
+    "quad": [
+      69,
+      70,
+      79,
+      82,
+      87,
+      89,
+      "pos",
+      "k30u",
+      "dual-speaker",
+      "much stronger"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "support": 3,
+    "removed": false,
+    "quad_correct": true
+  }
+]

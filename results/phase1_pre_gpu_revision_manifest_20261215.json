@@ -1,0 +1,223 @@
+{
+  "generated_at": "2026-12-16 00:17:43",
+  "spec_version": "adsr_v1_20261214",
+  "modified_and_added_files": [
+    {
+      "size": 28647,
+      "sha256_raw": "26b155836e81ad961288433f077082802651296a88858ccd118932a4042603b5",
+      "sha256_lf": "26b155836e81ad961288433f077082802651296a88858ccd118932a4042603b5",
+      "has_crlf": false,
+      "file": "run_tacomoe_all.py",
+      "status": "modified"
+    },
+    {
+      "size": 11908,
+      "sha256_raw": "94d95b5a8813df46c01d75f754f80c36dfeaecac1117615dc6cc0229d28888c4",
+      "sha256_lf": "419b2099632802fa4b022892dc18ec2b80c378cdcfe37374dbd71c11e1e35583",
+      "has_crlf": true,
+      "file": "src/MLoRA/arguments.py",
+      "status": "modified"
+    },
+    {
+      "size": 18280,
+      "sha256_raw": "d40deadf9b880731acd08291ada9c109bac97c37307aab9036a4a9acf484fe79",
+      "sha256_lf": "d40deadf9b880731acd08291ada9c109bac97c37307aab9036a4a9acf484fe79",
+      "has_crlf": false,
+      "file": "src/MLoRA/peft/shared.py",
+      "status": "modified"
+    },
+    {
+      "size": 74846,
+      "sha256_raw": "195b11dfb963502afcb66367b83fd0914487bc10d8c3f5a386d93cae86bc1c95",
+      "sha256_lf": "f02efbe2478cf243f464f67ae388c474243c1359a8d3b985aba1591a9ba596d4",
+      "has_crlf": true,
+      "file": "src/MLoRA/peft/peft_model.py",
+      "status": "modified"
+    },
+    {
+      "size": 16873,
+      "sha256_raw": "9af229cf75cb35f027822bacabd719c8b91aab356be654af78b4c549132da0fc",
+      "sha256_lf": "ac6e7cf49f11d950ed1c83e4cb5e886ef0873e0f5d595f2e20ed6b345dac5caf",
+      "has_crlf": true,
+      "file": "src/MLoRA/peft/tuners/mmoeloraS.py",
+      "status": "modified"
+    },
+    {
+      "size": 8416,
+      "sha256_raw": "a1e9fa85bea1ac60e0295de9cd5e07109ef28e53c0af509d24466a5f12ee0517",
+      "sha256_lf": "a77dbcd0aba24dc5a980c9a1a77e9321983593b74ebc681a51ca8e9f05caaba3",
+      "has_crlf": true,
+      "file": "src/MLoRA/peft/utils/config.py",
+      "status": "modified"
+    },
+    {
+      "size": 13804,
+      "sha256_raw": "33f780ca5662c696833ccfb8b297d276f02deb94a16f66bc7e55221ff26dd46f",
+      "sha256_lf": "c86267fb04ebe2110e4062df78eb3eea08d6c4bb7c2d746d5c047bf03356a4ec",
+      "has_crlf": true,
+      "file": "src/MLoRA/peft/utils/save_and_load.py",
+      "status": "modified"
+    },
+    {
+      "size": 232882,
+      "sha256_raw": "5ff98179f953f251ebde56b8bbd6488ccde8880a8f5ceabe9b2e1c69ef3172c5",
+      "sha256_lf": "4e3cfff68c4621b7ad7129aa53660c83953cd54dbad2587489c3d8f82eda5545",
+      "has_crlf": true,
+      "file": "src/MLoRA/trainer_qwen.py",
+      "status": "modified"
+    },
+    {
+      "size": 13335,
+      "sha256_raw": "906d25bdd6a88c1e40d49907e9a92b8ccd9c19860ac6cfd904d0abb8afdf3ebd",
+      "sha256_lf": "9c9fcb19c2fe56e996583159a8c41c42d70940f043b1f18c4ebb3cabefd73d3a",
+      "has_crlf": true,
+      "file": "src/MLoRA/trainer_seq2seq.py",
+      "status": "modified"
+    },
+    {
+      "size": 26951,
+      "sha256_raw": "fa435438254aec4e37e6b0f6a25dba2297fbf6e8fa5a45142ec812d51d3df1a9",
+      "sha256_lf": "fa435438254aec4e37e6b0f6a25dba2297fbf6e8fa5a45142ec812d51d3df1a9",
+      "has_crlf": false,
+      "file": "src/data_processor/qwen.py",
+      "status": "modified"
+    },
+    {
+      "size": 12258,
+      "sha256_raw": "37c7909171b08a4b8e5084e4c3b6f025de0e974222cc94b1f879c483f4a7f137",
+      "sha256_lf": "37c7909171b08a4b8e5084e4c3b6f025de0e974222cc94b1f879c483f4a7f137",
+      "has_crlf": false,
+      "file": "src/data_processor/collator.py",
+      "status": "modified"
+    },
+    {
+      "size": 97018,
+      "sha256_raw": "b4e5a94cac120bfa8d7935835763f08b06c51964e83c3a8f92094dbd9ae3eeaf",
+      "sha256_lf": "b4e5a94cac120bfa8d7935835763f08b06c51964e83c3a8f92094dbd9ae3eeaf",
+      "has_crlf": false,
+      "file": "tools/verify_phase1_cpu.py",
+      "status": "added"
+    },
+    {
+      "size": 18885,
+      "sha256_raw": "a0ac120ac3ec17e5aaedb1ec4bbf49cf1a572c6d3e0f2b766a14e9f99888c389",
+      "sha256_lf": "a0ac120ac3ec17e5aaedb1ec4bbf49cf1a572c6d3e0f2b766a14e9f99888c389",
+      "has_crlf": false,
+      "file": "tools/compare_route_valid.py",
+      "status": "added"
+    },
+    {
+      "size": 35239,
+      "sha256_raw": "23d033f2c67abef2611ad3dcde16e625da3435d948fe34144ecc8d26db5a8b72",
+      "sha256_lf": "23d033f2c67abef2611ad3dcde16e625da3435d948fe34144ecc8d26db5a8b72",
+      "has_crlf": false,
+      "file": "tools/route_artifact_mgr.py",
+      "status": "added"
+    },
+    {
+      "size": 24401,
+      "sha256_raw": "edb14f49d26613dc0ad3c3743db0f2b4c3a823a57a2e81419ec9c17aefaccdc7",
+      "sha256_lf": "edb14f49d26613dc0ad3c3743db0f2b4c3a823a57a2e81419ec9c17aefaccdc7",
+      "has_crlf": false,
+      "file": "tools/gpu_smoke_verify.py",
+      "status": "added"
+    },
+    {
+      "size": 4876,
+      "sha256_raw": "ae38c13a680ede3e5b418ef0fed721a4f48b7ab7078d601c3f860dff3b6f1c43",
+      "sha256_lf": "ae38c13a680ede3e5b418ef0fed721a4f48b7ab7078d601c3f860dff3b6f1c43",
+      "has_crlf": false,
+      "file": "scripts/train_route_abc.sh",
+      "status": "added"
+    },
+    {
+      "size": 5290,
+      "sha256_raw": "26efa42e20e39876cd94b478ef9be5798ed53323ff86fbcce21d57478071876a",
+      "sha256_lf": "26efa42e20e39876cd94b478ef9be5798ed53323ff86fbcce21d57478071876a",
+      "has_crlf": false,
+      "file": "scripts/eval_route_valid.sh",
+      "status": "added"
+    },
+    {
+      "size": 5489,
+      "sha256_raw": "d9c6b900bf8f62a8a56d04245e875cc2a9c1be6f021684cb25ad48d7832538c1",
+      "sha256_lf": "d9c6b900bf8f62a8a56d04245e875cc2a9c1be6f021684cb25ad48d7832538c1",
+      "has_crlf": false,
+      "file": "scripts/smoke_route_valid_only.sh",
+      "status": "added"
+    },
+    {
+      "size": 28108,
+      "sha256_raw": "cefe9d791f23ad3c97a9c11222a8e6a912f759d5dd89ffa055329907dee63707",
+      "sha256_lf": "26818661c1ed4c77d94b7541df37aacf47559b956f961aeb00f46689448574ff",
+      "has_crlf": true,
+      "file": "results/phase1_cpu_acceptance_report.json",
+      "status": "added"
+    }
+  ],
+  "frozen_untouched_files": [
+    {
+      "size": 79701,
+      "sha256_raw": "4b4e78661d271627f9f48c94902fc33ecd979437c88db9605b4a3d0c29f18607",
+      "sha256_lf": "a10b6035a41ca8aca3e0068e846daad387995ef094f47d1685eb4cef66cdea69",
+      "has_crlf": true,
+      "file": "resourses/qwen2-7b/modeling_qwen2.py"
+    },
+    {
+      "size": 1159,
+      "sha256_raw": "2bdcb7b2caf68b26a7646e1ae250b1865530aa7c09179c49bc5cbdae15c0fd07",
+      "sha256_lf": "2bdcb7b2caf68b26a7646e1ae250b1865530aa7c09179c49bc5cbdae15c0fd07",
+      "has_crlf": false,
+      "file": "src/ds.config"
+    },
+    {
+      "size": 306,
+      "sha256_raw": "c8f4f711cf2e8bd80de64840e9cf6fcee900238f48f014589f22fa6994f9a9aa",
+      "sha256_lf": "e897e72afebffe910d160a81a032bfdd5ae5e9b658f6fc55c15dad7e062ce74b",
+      "has_crlf": true,
+      "file": "data/task_dataset.json"
+    },
+    {
+      "size": 20216,
+      "sha256_raw": "edeb0b57d46b5aa08c04aa4a705b6afb954807b1fadf43678df28b5f9db604e6",
+      "sha256_lf": "edeb0b57d46b5aa08c04aa4a705b6afb954807b1fadf43678df28b5f9db604e6",
+      "has_crlf": false,
+      "file": "tools/evaluate.py"
+    },
+    {
+      "size": 18433,
+      "sha256_raw": "b0542bcb687cea3d7da0b6f45e8e498f9d239e845e6f7c9a23dc1852c0ba6426",
+      "sha256_lf": "b0542bcb687cea3d7da0b6f45e8e498f9d239e845e6f7c9a23dc1852c0ba6426",
+      "has_crlf": false,
+      "file": "tools/build_data.py"
+    },
+    {
+      "size": 7614,
+      "sha256_raw": "b82bca31f7a57e89a21240c2151afe811f8eac1f3655bd1a4abfde8c2d0b8758",
+      "sha256_lf": "8684130a41dc643092dfeeb9bb5902146389c014504aa7e812df5d1648852950",
+      "has_crlf": true,
+      "file": "../DiaASQ/src/run_eval.py"
+    },
+    {
+      "size": 59563489,
+      "sha256_raw": "cba9465d64933a4471b638f8e96c63280396d51e3025ab4195a6178d270b901f",
+      "sha256_lf": "223713c48b119a11a4ed627d2fa7315a1dfab4a4890e362e73c9692ff01d8994",
+      "has_crlf": true,
+      "file": "data/en/task/train.json"
+    },
+    {
+      "size": 1388852,
+      "sha256_raw": "f035bae99d1787570aeedfbd252766d38731219b991eba4029afd0836d129cb4",
+      "sha256_lf": "f035bae99d1787570aeedfbd252766d38731219b991eba4029afd0836d129cb4",
+      "has_crlf": false,
+      "file": "data/en/task/valid_quad.json"
+    },
+    {
+      "size": 2492105,
+      "sha256_raw": "c55fcd145656945d22beab76e8bf11bb5198144c89f78a63fa4d7613057b6c2f",
+      "sha256_lf": "c55fcd145656945d22beab76e8bf11bb5198144c89f78a63fa4d7613057b6c2f",
+      "has_crlf": false,
+      "file": "../DiaASQ/data/dataset/jsons_en/valid.json"
+    }
+  ]
+}

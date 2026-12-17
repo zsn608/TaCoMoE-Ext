@@ -1,0 +1,23 @@
+Item	Prec.	Rec.	F1
+------------------------------
+Target	87.07	52.43	65.45
+Aspect	77.45	49.07	60.08
+Opinion	61.54	57.86	59.64
+------------------------------
+TA	63.08	47.60	54.25
+TO	50.61	50.13	50.37
+AO	59.90	49.31	54.09
+------------------------------
+Micro	46.88	39.28	42.75
+Iden	51.61	43.24	47.06
+------------------------------
+Intra	48.66	43.03	45.67
+Inter	39.56	27.27	32.29
+Cross-1	46.55	28.72	35.53
+Cross-2	27.27	19.35	22.64
+Cross-3	27.27	42.86	33.33
+------------------------------
+Quadruple (text-level, incl. 'Not mentioned')	P=39.08	R=38.48	F1=38.78
+Non-opinion detection	P=81.76	R=83.73	F1=82.74
+tasks in pred file: ['quadruples']
+elements that could not be located in dialogue (per task): {'quadruples': 10}

@@ -1,0 +1,938 @@
+[
+  {
+    "doc_id": "0122",
+    "utt_id": 1,
+    "before": [
+      47,
+      48,
+      -1,
+      -1,
+      57,
+      58,
+      "neg",
+      "apple",
+      "Not mentioned",
+      "low"
+    ],
+    "after": [
+      47,
+      48,
+      58,
+      59,
+      57,
+      58,
+      "neg",
+      "apple",
+      "battery",
+      "low"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0202",
+    "utt_id": 1,
+    "before": [
+      163,
+      165,
+      -1,
+      -1,
+      149,
+      152,
+      "neg",
+      "Xiaomi 9",
+      "Not mentioned",
+      "don't understand"
+    ],
+    "after": [
+      163,
+      165,
+      154,
+      155,
+      149,
+      152,
+      "neg",
+      "Xiaomi 9",
+      "optimizes",
+      "don't understand"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0212",
+    "utt_id": 0,
+    "before": [
+      3,
+      5,
+      -1,
+      -1,
+      25,
+      28,
+      "neg",
+      "Mi 10",
+      "Not mentioned",
+      "a little obvious"
+    ],
+    "after": [
+      3,
+      5,
+      23,
+      24,
+      25,
+      28,
+      "neg",
+      "Mi 10",
+      "heat",
+      "a little obvious"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0312",
+    "utt_id": 5,
+    "before": [
+      154,
+      155,
+      -1,
+      -1,
+      176,
+      179,
+      "neg",
+      "835",
+      "Not mentioned",
+      "think too much"
+    ],
+    "after": [
+      154,
+      155,
+      168,
+      170,
+      176,
+      179,
+      "neg",
+      "835",
+      "play games",
+      "think too much"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 5,
+    "before": [
+      69,
+      70,
+      -1,
+      -1,
+      156,
+      158,
+      "neg",
+      "note8",
+      "Not mentioned",
+      "excessive control"
+    ],
+    "after": [
+      69,
+      70,
+      160,
+      161,
+      156,
+      158,
+      "neg",
+      "note8",
+      "sensor",
+      "excessive control"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0322",
+    "utt_id": 5,
+    "before": [
+      69,
+      70,
+      -1,
+      -1,
+      164,
+      166,
+      "neg",
+      "note8",
+      "Not mentioned",
+      "very rough"
+    ],
+    "after": [
+      69,
+      70,
+      160,
+      161,
+      164,
+      166,
+      "neg",
+      "note8",
+      "sensor",
+      "very rough"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0402",
+    "utt_id": 7,
+    "before": [
+      0,
+      2,
+      -1,
+      -1,
+      289,
+      291,
+      "neg",
+      "Meizu 18",
+      "Not mentioned",
+      "inexplicably failed"
+    ],
+    "after": [
+      0,
+      2,
+      286,
+      288,
+      289,
+      291,
+      "neg",
+      "Meizu 18",
+      "bluetooth headset",
+      "inexplicably failed"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 4,
+    "before": [
+      100,
+      101,
+      -1,
+      -1,
+      96,
+      97,
+      "other",
+      "mix4",
+      "Not mentioned",
+      "improvement"
+    ],
+    "after": [
+      100,
+      101,
+      90,
+      91,
+      96,
+      97,
+      "other",
+      "mix4",
+      "camera",
+      "improvement"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 0,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 7,
+    "before": [
+      146,
+      147,
+      -1,
+      -1,
+      144,
+      145,
+      "neg",
+      "12X",
+      "Not mentioned",
+      "difference"
+    ],
+    "after": [
+      146,
+      147,
+      143,
+      144,
+      144,
+      145,
+      "neg",
+      "12X",
+      "color",
+      "difference"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0482",
+    "utt_id": 7,
+    "before": [
+      148,
+      149,
+      -1,
+      -1,
+      144,
+      145,
+      "neg",
+      "12",
+      "Not mentioned",
+      "difference"
+    ],
+    "after": [
+      148,
+      149,
+      143,
+      144,
+      144,
+      145,
+      "neg",
+      "12",
+      "color",
+      "difference"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0512",
+    "utt_id": 2,
+    "before": [
+      92,
+      93,
+      -1,
+      -1,
+      95,
+      96,
+      "pos",
+      "13",
+      "Not mentioned",
+      "comfortable"
+    ],
+    "after": [
+      92,
+      93,
+      75,
+      76,
+      95,
+      96,
+      "pos",
+      "13",
+      "screen",
+      "comfortable"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0582",
+    "utt_id": 2,
+    "before": [
+      77,
+      78,
+      -1,
+      -1,
+      84,
+      85,
+      "neg",
+      "12x",
+      "Not mentioned",
+      "limit"
+    ],
+    "after": [
+      77,
+      78,
+      81,
+      82,
+      84,
+      85,
+      "neg",
+      "12x",
+      "batteries",
+      "limit"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0582",
+    "utt_id": 2,
+    "before": [
+      108,
+      109,
+      -1,
+      -1,
+      64,
+      65,
+      "pos",
+      "10p",
+      "Not mentioned",
+      "good"
+    ],
+    "after": [
+      108,
+      109,
+      63,
+      64,
+      64,
+      65,
+      "pos",
+      "10p",
+      "feels",
+      "good"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0662",
+    "utt_id": 0,
+    "before": [
+      3,
+      4,
+      -1,
+      -1,
+      49,
+      56,
+      "other",
+      "mix2",
+      "Not mentioned",
+      "which one is more cost-effective"
+    ],
+    "after": [
+      3,
+      4,
+      53,
+      56,
+      49,
+      56,
+      "other",
+      "mix2",
+      "cost - effective",
+      "which one is more cost-effective"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0662",
+    "utt_id": 0,
+    "before": [
+      47,
+      48,
+      -1,
+      -1,
+      49,
+      56,
+      "other",
+      "Apple",
+      "Not mentioned",
+      "which one is more cost-effective"
+    ],
+    "after": [
+      47,
+      48,
+      53,
+      56,
+      49,
+      56,
+      "other",
+      "Apple",
+      "cost - effective",
+      "which one is more cost-effective"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0672",
+    "utt_id": 4,
+    "before": [
+      129,
+      132,
+      -1,
+      -1,
+      174,
+      175,
+      "pos",
+      "neo5 Vitality version",
+      "Not mentioned",
+      "enough"
+    ],
+    "after": [
+      129,
+      132,
+      170,
+      172,
+      174,
+      175,
+      "pos",
+      "neo5 Vitality version",
+      "fast charge",
+      "enough"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0722",
+    "utt_id": 2,
+    "before": [
+      102,
+      103,
+      -1,
+      -1,
+      107,
+      108,
+      "neg",
+      "Apple",
+      "Not mentioned",
+      "uncomfortable"
+    ],
+    "after": [
+      102,
+      103,
+      99,
+      101,
+      107,
+      108,
+      "neg",
+      "Apple",
+      "daily use",
+      "uncomfortable"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0802",
+    "utt_id": 5,
+    "before": [
+      302,
+      303,
+      -1,
+      -1,
+      287,
+      288,
+      "pos",
+      "MIUI",
+      "Not mentioned",
+      "few"
+    ],
+    "after": [
+      302,
+      303,
+      282,
+      283,
+      287,
+      288,
+      "pos",
+      "MIUI",
+      "bugs",
+      "few"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0842",
+    "utt_id": 1,
+    "before": [
+      80,
+      82,
+      -1,
+      -1,
+      107,
+      108,
+      "neg",
+      "12 Pro",
+      "Not mentioned",
+      "poor"
+    ],
+    "after": [
+      80,
+      82,
+      108,
+      109,
+      107,
+      108,
+      "neg",
+      "12 Pro",
+      "fluency",
+      "poor"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0862",
+    "utt_id": 7,
+    "before": [
+      1,
+      2,
+      -1,
+      -1,
+      193,
+      195,
+      "neg",
+      "mate40p",
+      "Not mentioned",
+      "very bad"
+    ],
+    "after": [
+      1,
+      2,
+      205,
+      207,
+      193,
+      195,
+      "neg",
+      "mate40p",
+      "battery life",
+      "very bad"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0862",
+    "utt_id": 7,
+    "before": [
+      1,
+      2,
+      -1,
+      -1,
+      250,
+      253,
+      "neg",
+      "mate40p",
+      "Not mentioned",
+      "don't like"
+    ],
+    "after": [
+      1,
+      2,
+      9,
+      11,
+      250,
+      253,
+      "neg",
+      "mate40p",
+      "battery life",
+      "don't like"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 0,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0892",
+    "utt_id": 1,
+    "before": [
+      16,
+      17,
+      -1,
+      -1,
+      17,
+      20,
+      "neg",
+      "Xiaomi",
+      "Not mentioned",
+      "didn't optimize"
+    ],
+    "after": [
+      16,
+      17,
+      11,
+      12,
+      17,
+      20,
+      "neg",
+      "Xiaomi",
+      "experience",
+      "didn't optimize"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0902",
+    "utt_id": 5,
+    "before": [
+      196,
+      197,
+      -1,
+      -1,
+      210,
+      212,
+      "pos",
+      "mate",
+      "Not mentioned",
+      "perfect score"
+    ],
+    "after": [
+      196,
+      197,
+      207,
+      208,
+      210,
+      212,
+      "pos",
+      "mate",
+      "experience",
+      "perfect score"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": true
+  },
+  {
+    "doc_id": "0902",
+    "utt_id": 5,
+    "before": [
+      196,
+      197,
+      -1,
+      -1,
+      239,
+      241,
+      "pos",
+      "mate",
+      "Not mentioned",
+      "very good"
+    ],
+    "after": [
+      196,
+      197,
+      237,
+      238,
+      239,
+      241,
+      "pos",
+      "mate",
+      "experience",
+      "very good"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0922",
+    "utt_id": 6,
+    "before": [
+      160,
+      164,
+      -1,
+      -1,
+      173,
+      174,
+      "neg",
+      "Mi 10 Youth Edition",
+      "Not mentioned",
+      "lower"
+    ],
+    "after": [
+      160,
+      164,
+      171,
+      172,
+      173,
+      174,
+      "neg",
+      "Mi 10 Youth Edition",
+      "positioning",
+      "lower"
+    ],
+    "votes": {
+      "TA": 1,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": true,
+    "original_implicit_correct": false,
+    "quad_correct": false
+  },
+  {
+    "doc_id": "0932",
+    "utt_id": 1,
+    "before": [
+      43,
+      44,
+      -1,
+      -1,
+      55,
+      59,
+      "neg",
+      "iqoo",
+      "Not mentioned",
+      "not as fast as"
+    ],
+    "after": [
+      43,
+      44,
+      51,
+      54,
+      55,
+      59,
+      "neg",
+      "iqoo",
+      "fingerprint unlocking speed",
+      "not as fast as"
+    ],
+    "votes": {
+      "TA": 0,
+      "TO": 1,
+      "AO": 1
+    },
+    "accepted_AO_TA": false,
+    "original_implicit_correct": false,
+    "quad_correct": true
+  }
+]
